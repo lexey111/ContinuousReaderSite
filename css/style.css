@@ -3987,7 +3987,12 @@ html:not(.js) .cmp-pane[hidden] { display: block; margin-top: 40px; }
   color: var(--ink-soft); text-decoration: none; white-space: nowrap;
 }
 .fsub-home { font-weight: 600; color: var(--ink); margin-right: 6px; }
-.fsub-home::after { content: "›"; margin-left: 10px; color: var(--ink-fade); font-weight: 400; }
+/* The chevron is the strip's, not the link's (user, 28.11.2026: it was
+   underlined on its own — inside the inline-flex link it was a flex item,
+   and a link's underline reaches those). Ordered between the two. */
+.fsub-home { order: 0; }
+.fsub-inner::after { content: "›"; order: 1; margin: 0 6px 0 -4px; color: var(--ink-fade); font-weight: 400; }
+.fsub-item { order: 2; }
 .fsub-item .cta-dot { width: 8px; height: 8px; }
 .fsub-home:hover, .fsub-item:hover { background: var(--bg-deeper); color: var(--ink); }
 .fsub-item[aria-current="page"] { background: var(--bg-darker); color: var(--ink); font-weight: 600; }
