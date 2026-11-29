@@ -1077,6 +1077,7 @@ const translations = {
     'features.s4.mass.li4':       '<strong>Color tag and images</strong>Apply a color tag and choose whether to keep cover images and inline illustrations',
     'features.s4.mass.li5':       '<strong>Drag and drop</strong>Drop a folder or several files onto the library to start it; a single file opens the regular import dialog',
     'features.s4.mass.li6':       '<strong>Summary at the end</strong>How many imported, folders created, duplicates skipped, total size, and any errors',
+    'features.s4.mass.li7': '<strong>A Calibre library as it is</strong>Titles, authors, series, tags, descriptions and covers come from Calibre\'s own records; its Author/Title folders make no folders here, and nothing is written back into it',
 
     'features.s4.dialog.h':       'Import dialog',
     'features.s4.dialog.p1':      'When you import a book into ContinuousReader, you can set its metadata before it enters the library:',
@@ -3082,6 +3083,7 @@ const translations = {
     'features.s4.mass.li4':       '<strong>Цветная метка и изображения</strong>Назначьте цветную метку и выберите, сохранять ли обложки и иллюстрации',
     'features.s4.mass.li5':       '<strong>Перетаскивание</strong>Бросьте папку или несколько файлов на библиотеку, чтобы запустить; один файл открывает обычный диалог импорта',
     'features.s4.mass.li6':       '<strong>Итог в конце</strong>Сколько импортировано, создано папок, пропущено дубликатов, общий размер и список ошибок',
+    'features.s4.mass.li7': '<strong>Библиотека Calibre как есть</strong>Названия, авторы, серии, теги, аннотации и обложки берутся из записей самого Calibre; его папки «Автор/Название» не превращаются в папки здесь, и в саму библиотеку ничего не записывается',
 
     'features.s4.dialog.h':       'Диалог импорта',
     'features.s4.dialog.p1':      'Импортируя книгу в ContinuousReader, вы можете задать её метаданные до того, как она попадёт в библиотеку:',
@@ -4765,6 +4767,7 @@ const translations = {
     'features.s4.mass.li4':       '<strong>Кольорова мітка та зображення</strong>Призначте кольорову мітку й виберіть, чи зберігати обкладинки та ілюстрації',
     'features.s4.mass.li5':       '<strong>Перетягування</strong>Киньте теку або кілька файлів на бібліотеку, щоб запустити; один файл відкриває звичайний діалог імпорту',
     'features.s4.mass.li6':       '<strong>Підсумок у кінці</strong>Скільки імпортовано, створено тек, пропущено дублікатів, загальний розмір і список помилок',
+    'features.s4.mass.li7': '<strong>Бібліотека Calibre як є</strong>Назви, автори, серії, теги, анотації й обкладинки беруться із записів самого Calibre; його теки «Автор/Назва» не стають теками тут, і до самої бібліотеки нічого не записується',
 
     'features.s4.dialog.h':       'Діалог імпорту',
     'features.s4.dialog.p1':      'Імпортуючи книгу до ContinuousReader, ви можете задати її метадані ще до того, як вона потрапить до бібліотеки:',
@@ -6446,6 +6449,7 @@ const translations = {
     'features.s4.mass.li4':       '<strong>Etiqueta de color e imágenes</strong>Asigna una etiqueta de color y elige si conservar portadas e ilustraciones',
     'features.s4.mass.li5':       '<strong>Arrastrar y soltar</strong>Suelta una carpeta o varios archivos en la biblioteca para iniciarlo; un solo archivo abre el diálogo de importación normal',
     'features.s4.mass.li6':       '<strong>Resumen al final</strong>Cuántos importados, carpetas creadas, duplicados omitidos, tamaño total y los errores',
+    'features.s4.mass.li7': '<strong>Una biblioteca de Calibre tal cual</strong>Títulos, autores, series, etiquetas, descripciones y portadas se toman de los registros del propio Calibre; sus carpetas Autor/Título no crean carpetas aquí y no se escribe nada en ella',
 
     'features.s4.dialog.h':       'Diálogo de importación',
     'features.s4.dialog.p1':      'Cuando importas un libro a ContinuousReader, puedes definir sus metadatos antes de que entre en la biblioteca:',
@@ -8129,6 +8133,7 @@ const translations = {
     'features.s4.mass.li4':       '<strong>Étiquette de couleur et images</strong>Attribuez une étiquette de couleur et choisissez de conserver ou non les couvertures et illustrations',
     'features.s4.mass.li5':       '<strong>Glisser-déposer</strong>Déposez un dossier ou plusieurs fichiers sur la bibliothèque pour le lancer ; un seul fichier ouvre la boîte de dialogue d’importation habituelle',
     'features.s4.mass.li6':       '<strong>Résumé à la fin</strong>Combien d’importés, de dossiers créés, de doublons ignorés, la taille totale et les erreurs',
+    'features.s4.mass.li7': '<strong>Une bibliothèque Calibre telle quelle</strong>Titres, auteurs, séries, étiquettes, résumés et couvertures viennent des fiches de Calibre lui-même ; ses dossiers Auteur/Titre ne créent pas de dossiers ici, et rien n’y est écrit',
 
     'features.s4.dialog.h':       'Dialogue d’importation',
     'features.s4.dialog.p1':      'Quand vous importez un livre dans ContinuousReader, vous pouvez régler ses métadonnées avant qu’il entre dans la bibliothèque :',
@@ -9811,6 +9816,7 @@ const translations = {
     'features.s4.mass.li4':       '<strong>Farbmarkierung und Bilder</strong>Vergib eine Farbmarkierung und wähle, ob Cover und Illustrationen behalten werden',
     'features.s4.mass.li5':       '<strong>Ziehen und Ablegen</strong>Ziehe einen Ordner oder mehrere Dateien auf die Bibliothek, um zu starten; eine einzelne Datei öffnet den normalen Importdialog',
     'features.s4.mass.li6':       '<strong>Zusammenfassung am Ende</strong>Wie viele importiert, Ordner erstellt, Duplikate übersprungen, Gesamtgröße und etwaige Fehler',
+    'features.s4.mass.li7': '<strong>Eine Calibre-Bibliothek, wie sie ist</strong>Titel, Autoren, Serien, Schlagwörter, Beschreibungen und Cover kommen aus Calibres eigenen Einträgen; seine Ordner Autor/Titel werden hier nicht zu Ordnern, und in die Bibliothek selbst wird nichts geschrieben',
 
     'features.s4.dialog.h':       'Import-Dialog',
     'features.s4.dialog.p1':      'Wenn du ein Buch in ContinuousReader importierst, kannst du seine Metadaten festlegen, bevor es in der Bibliothek landet:',
@@ -11576,6 +11582,7 @@ const translations = {
     'features.s4.mass.li4': '<strong>颜色标签和图片</strong>设置颜色标签，并选择是否保留封面图片和正文插图',
     'features.s4.mass.li5': '<strong>拖放</strong>把一个文件夹或多个文件拖到资料库上即可开始；单个文件则打开常规的导入对话框',
     'features.s4.mass.li6': '<strong>最后给出汇总</strong>导入了多少本、新建了多少文件夹、跳过了多少重复项、总大小，以及所有错误',
+    'features.s4.mass.li7': '<strong>Calibre 书库原样导入</strong>标题、作者、系列、标签、简介和封面都取自 Calibre 自己的记录；它的“作者/书名”文件夹不会在这里变成文件夹，也不会向 Calibre 书库写入任何内容',
     'features.s4.dialog.h': '导入对话框',
     'features.s4.dialog.p1': '把书导入 ContinuousReader 时，可以在它进入资料库之前设置元数据：',
     'features.s4.dialog.li1': '<strong>重复检测</strong>与现有资料库比对，并显示重复的书已经在哪里',
