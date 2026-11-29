@@ -4171,3 +4171,9 @@ html:not(.js) .wiz-progress { display: none; }
 @media (max-width: 900px) {
   .fsub-app-visual img { max-width: 260px; }
 }
+
+/* Features: the box that sends WebReader and NanoReader readers to their own
+   pages, under the badges' legend (user, 29.11.2026). */
+.legend.legend-elsewhere { margin-top: 12px; line-height: 1.7; }
+.legend-elsewhere a { white-space: nowrap; }
+.legend-elsewhere .cta-dot { display: inline-block; margin-right: 6px; vertical-align: 1px; }

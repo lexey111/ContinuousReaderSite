@@ -812,6 +812,7 @@ const translations = {
     'features.header.subtitle': 'A closer look at how ContinuousReader is built and what it can do.',
     'features.header.intro': 'This page is a guided tour. If you’re comparing reading apps on specific capabilities — formats, sync behavior, theming, translation — you’ll find them organized below. If you want a shorter overview, start with <a href="index.html">the home page</a>. If there’s something specific you need to know that isn’t here, <a href="mailto:hello@continuousreader.app">get in touch</a>.',
     'features.header.legend':   'Features marked <span class="badge-inline cr">ContinuousReader</span> are part of the full app. Those marked <span class="badge-inline pr">PlainReader</span> are also on the bookshelf, and those marked <span class="badge-inline jr">JustReader</span> are in the free three-book reader too. <strong>Most of the reading experience is shared by all three</strong>; the library, iCloud sync, and watched OPDS feeds are ContinuousReader only.',
+    'features.header.elsewhere': '<strong>WebReader and NanoReader are not on this page.</strong> They are simpler: three books, no library. Each has a page of its own: <a href="web-reader.html"><span class="cta-dot dot-wr" aria-hidden="true"></span>WebReader</a> for a browser, <a href="nanoreader.html"><span class="cta-dot dot-nr" aria-hidden="true"></span>NanoReader</a> for Windows, Linux and Mac.',
 
     // Section 1 — The reader
     'features.s1.label':   'Section one',
@@ -2816,6 +2817,7 @@ const translations = {
     'features.header.subtitle': 'Подробнее о том, как устроен ContinuousReader и что он умеет.',
     'features.header.intro': 'Это обзорная экскурсия. Если вы сравниваете приложения для чтения по конкретным возможностям — форматы, поведение синхронизации, темы, перевод — всё это найдётся ниже. Если нужен более краткий обзор, начните с <a href="index.html">главной страницы</a>. Если вам важно что-то конкретное, чего здесь нет, <a href="mailto:hello@continuousreader.app">напишите</a>.',
     'features.header.legend':   'Возможности, отмеченные <span class="badge-inline cr">ContinuousReader</span>, входят в полное приложение. Отмеченные <span class="badge-inline pr">PlainReader</span> есть и на книжной полке, а отмеченные <span class="badge-inline jr">JustReader</span> — и в бесплатной читалке на три книги. <strong>Большая часть опыта чтения общая для всех трёх</strong>; библиотека, синхронизация iCloud и отслеживание каталогов OPDS — только в ContinuousReader.',
+    'features.header.elsewhere': '<strong>WebReader и NanoReader здесь не описаны.</strong> Они проще: три книги, без библиотеки. У каждой своя страница: <a href="web-reader.html"><span class="cta-dot dot-wr" aria-hidden="true"></span>WebReader</a> для браузера, <a href="nanoreader.html"><span class="cta-dot dot-nr" aria-hidden="true"></span>NanoReader</a> для Windows, Linux и Mac.',
 
     // Section 1 — The reader
     'features.s1.label':   'Раздел первый',
@@ -4498,6 +4500,7 @@ const translations = {
     'features.header.subtitle': 'Детальний погляд на те, як побудовано ContinuousReader і що він уміє.',
     'features.header.intro': 'Ця сторінка — оглядова екскурсія. Якщо ви порівнюєте читалки за конкретними можливостями — формати, синхронізація, теми, переклад — усе впорядковано нижче. Якщо потрібен коротший огляд, почніть із <a href="index.html">головної сторінки</a>. Якщо вам бракує чогось конкретного, чого тут немає, <a href="mailto:hello@continuousreader.app">напишіть нам</a>.',
     'features.header.legend':   'Можливості, позначені <span class="badge-inline cr">ContinuousReader</span>, належать повній версії застосунку. Позначені <span class="badge-inline pr">PlainReader</span> є й на книжковій полиці, а позначені <span class="badge-inline jr">JustReader</span> — і в безкоштовній читалці на три книги. <strong>Більшість читацького досвіду спільна для всіх трьох</strong>; бібліотека, синхронізація iCloud і спостереження за стрічками OPDS — тільки в ContinuousReader.',
+    'features.header.elsewhere': '<strong>WebReader і NanoReader тут не описано.</strong> Вони простіші: три книжки, без бібліотеки. Кожна має свою сторінку: <a href="web-reader.html"><span class="cta-dot dot-wr" aria-hidden="true"></span>WebReader</a> для браузера, <a href="nanoreader.html"><span class="cta-dot dot-nr" aria-hidden="true"></span>NanoReader</a> для Windows, Linux і Mac.',
 
     // Section 1 — The reader
     'features.s1.label':   'Розділ перший',
@@ -6178,6 +6181,7 @@ const translations = {
     'features.header.subtitle': 'Una mirada en profundidad a cómo está construido ContinuousReader y lo que puede hacer.',
     'features.header.intro': 'Esta página es un recorrido guiado. Si estás comparando lectores por funciones concretas —formatos, comportamiento de la sincronización, temas, traducción— las encontrarás organizadas más abajo. Si prefieres un resumen más breve, empieza por <a href="index.html">la página de inicio</a>. Y si necesitas saber algo específico que no aparece aquí, <a href="mailto:hello@continuousreader.app">escríbenos</a>.',
     'features.header.legend':   'Las funciones marcadas como <span class="badge-inline cr">ContinuousReader</span> forman parte de la aplicación completa. Las marcadas como <span class="badge-inline pr">PlainReader</span> están también en la estantería, y las marcadas como <span class="badge-inline jr">JustReader</span> están además en el lector gratuito de tres libros. <strong>La mayor parte de la experiencia de lectura es común a las tres</strong>; la biblioteca, la sincronización con iCloud y los vigilantes de OPDS son exclusivos de ContinuousReader.',
+    'features.header.elsewhere': '<strong>WebReader y NanoReader no aparecen en esta página.</strong> Son más sencillos: tres libros, sin biblioteca. Cada uno tiene su propia página: <a href="web-reader.html"><span class="cta-dot dot-wr" aria-hidden="true"></span>WebReader</a> para el navegador, <a href="nanoreader.html"><span class="cta-dot dot-nr" aria-hidden="true"></span>NanoReader</a> para Windows, Linux y Mac.',
 
     // Section 1 — The reader
     'features.s1.label':   'Sección uno',
@@ -7860,6 +7864,7 @@ const translations = {
     'features.header.subtitle': 'Un regard plus attentif sur la conception de ContinuousReader et ce qu’il sait faire.',
     'features.header.intro': 'Cette page est une visite guidée. Si vous comparez des applications de lecture sur des capacités précises — formats, comportement de la synchronisation, thèmes, traduction — vous les trouverez organisées ci-dessous. Pour un aperçu plus court, commencez par <a href="index.html">la page d’accueil</a>. S’il vous manque une information précise qui ne figure pas ici, <a href="mailto:hello@continuousreader.app">écrivez-nous</a>.',
     'features.header.legend':   'Les fonctionnalités marquées <span class="badge-inline cr">ContinuousReader</span> font partie de l’application complète. Celles marquées <span class="badge-inline pr">PlainReader</span> sont aussi sur l’étagère, et celles marquées <span class="badge-inline jr">JustReader</span> figurent également dans le lecteur gratuit à trois livres. <strong>L’essentiel de l’expérience de lecture est partagé par les trois</strong> ; la bibliothèque, la synchronisation iCloud et les veilleurs OPDS restent exclusifs à ContinuousReader.',
+    'features.header.elsewhere': '<strong>WebReader et NanoReader ne figurent pas sur cette page.</strong> Ils sont plus simples : trois livres, sans bibliothèque. Chacun a sa propre page : <a href="web-reader.html"><span class="cta-dot dot-wr" aria-hidden="true"></span>WebReader</a> pour le navigateur, <a href="nanoreader.html"><span class="cta-dot dot-nr" aria-hidden="true"></span>NanoReader</a> pour Windows, Linux et Mac.',
 
     // Section 1 — The reader
     'features.s1.label':   'Section un',
@@ -9541,6 +9546,7 @@ const translations = {
     'features.header.subtitle': 'Ein genauerer Blick darauf, wie ContinuousReader aufgebaut ist und was es kann.',
     'features.header.intro': 'Diese Seite ist eine Rundtour. Wenn du Leseanwendungen anhand konkreter Fähigkeiten vergleichst — Formate, Sync-Verhalten, Themes, Übersetzung — findest du diese unten geordnet vor. Wenn du eine kürzere Übersicht möchtest, beginn mit <a href="index.html">der Startseite</a>. Falls du etwas Bestimmtes wissen musst, das hier nicht steht, <a href="mailto:hello@continuousreader.app">melde dich gerne</a>.',
     'features.header.legend':   'Funktionen mit der Kennzeichnung <span class="badge-inline cr">ContinuousReader</span> sind Teil der vollständigen App. Die mit <span class="badge-inline pr">PlainReader</span> gekennzeichneten stehen auch im Bücherregal, und die mit <span class="badge-inline jr">JustReader</span> gekennzeichneten zusätzlich im kostenlosen Drei-Bücher-Reader. <strong>Der Großteil des Leseerlebnisses ist allen dreien gemeinsam</strong>; Bibliothek, iCloud-Sync und beobachtete OPDS-Feeds gibt es nur in ContinuousReader.',
+    'features.header.elsewhere': '<strong>WebReader und NanoReader stehen nicht auf dieser Seite.</strong> Sie sind einfacher: drei Bücher, keine Bibliothek. Jeder hat eine eigene Seite: <a href="web-reader.html"><span class="cta-dot dot-wr" aria-hidden="true"></span>WebReader</a> für den Browser, <a href="nanoreader.html"><span class="cta-dot dot-nr" aria-hidden="true"></span>NanoReader</a> für Windows, Linux und Mac.',
 
     // Section 1 — The reader
     'features.s1.label':   'Abschnitt eins',
@@ -10370,6 +10376,7 @@ const translations = {
     'meta.whatsnew19.title': '1.9 “Painted Lady” — 版本概览 — ContinuousReader',
     'nano.alt': '一台老式电脑，屏幕上有一只蝴蝶，前面摊开着一本植物学的书',
     'web.alt': '一个像匣子一样打开的古老地球仪，里面放着一本植物学的书',
+    'features.header.elsewhere': '<strong>本页不介绍 WebReader 和 NanoReader。</strong>它们更简单：三本书，没有资料库。各有自己的页面：<a href="web-reader.html"><span class="cta-dot dot-wr" aria-hidden="true"></span>WebReader</a> 用于浏览器，<a href="nanoreader.html"><span class="cta-dot dot-nr" aria-hidden="true"></span>NanoReader</a> 用于 Windows、Linux 和 Mac。',
     'nano.family': '整个应用家族',
     'nanodl.beta': '这是测试版。NanoReader 已经可以用来阅读，但仍可能出现问题。如果你发现了，请<a href="contact.html">写信告诉我们</a>。',
     'nanodl.eyebrow': 'NanoReader · 免费 · 测试版',
