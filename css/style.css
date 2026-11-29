@@ -4177,3 +4177,27 @@ html:not(.js) .wiz-progress { display: none; }
 .legend.legend-elsewhere { margin-top: 12px; line-height: 1.7; }
 .legend-elsewhere a { white-space: nowrap; }
 .legend-elsewhere .cta-dot { display: inline-block; margin-right: 6px; vertical-align: 1px; }
+
+/* compare.html (site #20): PlainReader or ContinuousReader against Apple
+   Books, Calibre and KOReader — a card each, ours beside theirs. */
+.cmp-switch { display: inline-flex; gap: 4px; margin-top: 28px; padding: 4px; border-radius: 999px; background: var(--bg-deeper); }
+.cmp-switch button { display: inline-flex; align-items: center; gap: 8px; border: 0; border-radius: 999px; padding: 8px 18px; background: transparent; color: var(--ink-soft); font: 500 15px/1 var(--sans); cursor: pointer; }
+.cmp-switch button:hover { color: var(--ink); }
+.cmp-switch button[aria-selected="true"] { background: var(--bg); color: var(--ink); box-shadow: 0 1px 3px rgba(0,0,0,0.12); }
+.cmp-switch .cta-dot { display: inline-block; }
+.cmp-section .cmp-app { display: none; }
+.cmp-section[data-shown="cr"] .cmp-app[data-app="cr"], .cmp-section[data-shown="pr"] .cmp-app[data-app="pr"] { display: block; }
+.cmp-card { padding: 28px 0 32px; border-top: 1px solid var(--rule); }
+.cmp-card:first-child { border-top: 0; padding-top: 0; }
+.cmp-name { font-family: var(--serif); font-size: 28px; font-weight: 500; margin: 0 0 18px; color: var(--ink); }
+.cmp-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+.cmp-col h3 { font-family: var(--sans); font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; margin: 0 0 12px; color: var(--ink-soft); }
+.cmp-ours h3 { color: var(--accent); }
+.cmp-col ul { margin: 0; padding-left: 18px; }
+.cmp-col li { font-family: var(--serif); font-size: 16px; line-height: 1.55; color: var(--ink-soft); margin-bottom: 8px; }
+.cmp-end { margin-top: 24px; padding: 20px 24px; background: var(--bg-deeper); border-left: 2px solid var(--accent); font-family: var(--serif); font-size: 16px; line-height: 1.6; color: var(--ink-soft); }
+:lang(zh) .cmp-col h3 { letter-spacing: 0.02em; }
+@media (max-width: 720px) { .cmp-cols { grid-template-columns: 1fr; gap: 18px; } }
+.cmp-title[data-for="pr"] { display: none; }
+html[data-cmp="pr"] .cmp-title[data-for="pr"] { display: block; }
+html[data-cmp="pr"] .cmp-title[data-for="cr"] { display: none; }
