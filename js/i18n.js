@@ -1579,6 +1579,7 @@ const translations = {
     'nano.p1': "Until then a book opens in the browser: nothing to install, and the book never leaves your device.",
     'nano.family': "The whole family",
     'nano.alt': "An old computer with a butterfly on its screen and a botanical book open before it",
+    'web.alt': "An old globe opened like a cabinet, a botanical book inside",
     'meta.nanodl.title': "NanoReader, a free reader for Windows, Linux and Mac",
     'meta.nanodl.desc': 'NanoReader, a free reader for Windows, Linux and Mac. Three books at once, with marks and a reading journal.',
     'nanodl.eyebrow': "NanoReader · free · beta",
@@ -2535,6 +2536,7 @@ const translations = {
     'nano.p1': "А пока книгу можно открыть в браузере: ничего не нужно устанавливать, и книга не покидает ваше устройство.",
     'nano.family': "Всё семейство",
     'nano.alt': "Старый компьютер с бабочкой на экране, перед ним раскрытая ботаническая книга",
+    'web.alt': "Старинный глобус, открытый как шкатулка, внутри ботаническая книга",
     'meta.nanodl.title': "NanoReader, бесплатная читалка для Windows, Linux и Mac",
     'meta.nanodl.desc': 'NanoReader, бесплатная читалка для Windows, Linux и Mac. Три книги сразу, с пометками и журналом чтения.',
     'nanodl.eyebrow': "NanoReader · бесплатно · бета",
@@ -4242,6 +4244,7 @@ const translations = {
     'nano.p1': "А поки книгу можна відкрити в браузері: нічого не треба встановлювати, і книга не залишає ваш пристрій.",
     'nano.family': "Усе сімейство",
     'nano.alt': "Старий комп’ютер із метеликом на екрані, перед ним розгорнута ботанічна книга",
+    'web.alt': "Старовинний глобус, відкритий як скринька, усередині ботанічна книга",
 
     // ---------- Privacy page ----------
     'meta.privacy.title':   'Політика конфіденційності — ContinuousReader',
@@ -5921,6 +5924,7 @@ const translations = {
     'nano.p1': "Mientras tanto, el libro se abre en el navegador: no hay que instalar nada y el libro no sale de tu dispositivo.",
     'nano.family': "Toda la familia",
     'nano.alt': "Un ordenador antiguo con una mariposa en la pantalla y un libro de botánica abierto delante",
+    'web.alt': "Un globo terráqueo antiguo abierto como un cofre, con un libro de botánica dentro",
 
     // ---------- Privacy page ----------
     'meta.privacy.title':   'Política de privacidad — ContinuousReader',
@@ -7602,6 +7606,7 @@ const translations = {
     'nano.p1': "En attendant, le livre s’ouvre dans le navigateur : rien à installer, et le livre ne quitte pas votre appareil.",
     'nano.family': "Toute la famille",
     'nano.alt': "Un vieil ordinateur, un papillon à l’écran et un livre de botanique ouvert devant",
+    'web.alt': "Un globe ancien ouvert comme un coffret, un livre de botanique à l’intérieur",
 
     // ---------- Privacy page ----------
     'meta.privacy.title':   'Politique de confidentialité — ContinuousReader',
@@ -9282,6 +9287,7 @@ const translations = {
     'nano.p1': "Bis dahin öffnet sich ein Buch im Browser: nichts zu installieren, und das Buch verlässt Ihr Gerät nicht.",
     'nano.family': "Die ganze Familie",
     'nano.alt': "Ein alter Computer mit einem Schmetterling auf dem Bildschirm, davor ein aufgeschlagenes Botanikbuch",
+    'web.alt': "Ein alter Globus, wie ein Kästchen geöffnet, darin ein Botanikbuch",
 
     // ---------- Privacy page ----------
     'meta.privacy.title':   'Datenschutz — ContinuousReader',
@@ -10363,6 +10369,7 @@ const translations = {
     'meta.whatsnew19.desc': 'ContinuousReader、PlainReader 和 JustReader 1.9 有哪些变化（附图）：JustReader 的三本书、全新的 PlainReader、侧面、标记和条件、系统界面、花边，以及家族里的两款新阅读器。',
     'meta.whatsnew19.title': '1.9 “Painted Lady” — 版本概览 — ContinuousReader',
     'nano.alt': '一台老式电脑，屏幕上有一只蝴蝶，前面摊开着一本植物学的书',
+    'web.alt': '一个像匣子一样打开的古老地球仪，里面放着一本植物学的书',
     'nano.family': '整个应用家族',
     'nanodl.beta': '这是测试版。NanoReader 已经可以用来阅读，但仍可能出现问题。如果你发现了，请<a href="contact.html">写信告诉我们</a>。',
     'nanodl.eyebrow': 'NanoReader · 免费 · 测试版',

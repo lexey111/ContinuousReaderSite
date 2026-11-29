@@ -4162,3 +4162,12 @@ html:not(.js) .wiz-progress { display: none; }
   max-width: 30ch;
 }
 .path-alt a { color: var(--accent); white-space: nowrap; }
+
+/* WebReader's «As an app»: the text beside the globe, the picture cut out of
+   its paper so it stands on the page's own ground in every light. */
+.fsub-app .fsub-app-header { margin-bottom: 40px; }
+.fsub-app-visual { display: flex; justify-content: center; }
+.fsub-app-visual img { width: 100%; max-width: 360px; height: auto; }
+@media (max-width: 900px) {
+  .fsub-app-visual img { max-width: 260px; }
+}
