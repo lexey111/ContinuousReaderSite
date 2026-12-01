@@ -70,8 +70,8 @@ The three Apple apps share the ReaderCore engine (local Swift Package), so the r
 - **Minimum OS**: iOS 17.0, macOS 14.0
 - **Storage**: SwiftData (local), iCloud KV Store + iCloud Drive (sync)
 - **Book storage**: Clean HTML files on disk with readable slug-based folder names
-- **Shipped version**: 1.9 "Painted Lady" (November 2026) for ContinuousReader, JustReader and PlainReader — the number tracks the shared engine generation, not each app
-- **Release highlights** (what changed in 1.9, with pictures): https://continuousreader.app/whats-new.html
+- **Shipped version**: 1.9.1 "Painted Lady" (December 2026; 1.9 came in November 2026) for ContinuousReader, JustReader and PlainReader — the number tracks the shared engine generation, not each app
+- **Release highlights** (what changed in 1.9.1 and 1.9, with pictures): https://continuousreader.app/whats-new.html
 - **1.8 highlights**: https://continuousreader.app/whats-new-1-8.html
 - **1.7 highlights**: https://continuousreader.app/whats-new-1-7.html
 - **1.6 highlights**: https://continuousreader.app/whats-new-1-6.html

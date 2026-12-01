@@ -3459,6 +3459,28 @@ code {
 }
 .changelog-group + .changelog-list { margin-top: 0; }
 
+/* A point release inside its release's block (1.9.1 in 1.9, user
+   2026-12-01): a small heading over its part, and the same heading under a
+   rule where the release's own part begins. Also the band that parts the
+   two on the highlights page (.wn-point). */
+.release-point {
+  margin: 30px 0 0;
+  font-family: var(--serif);
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 1.2;
+  color: var(--ink);
+}
+.release-point .changelog-date { font-size: 14px; }
+.release-point + .changelog-group { margin-top: 12px; }
+.release-point.is-earlier {
+  margin-top: 44px;
+  padding-top: 28px;
+  border-top: 1px solid var(--rule-strong);
+}
+.wn-section.wn-point { padding: 30px 0; }
+.wn-point .release-point { margin: 0; font-size: 30px; }
+
 /* A thank-you plate under a release's list (#874: a reader's letters). */
 .release-thanks {
   margin: 8px 0 18px;
