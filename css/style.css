@@ -323,7 +323,6 @@ a { color: inherit; }
 .nav-read:hover { color: var(--accent); }
 .nav-read:hover::after { transform: translateX(2px); }
 .nav-read .dev { color: inherit; }
-@media (max-width: 1180px) { .nav-version { display: none; } }
 
 .nav-links {
   display: flex;
@@ -3141,15 +3140,18 @@ code {
 /* ==========================================================
    RESPONSIVE
    ========================================================== */
+/* Five destinations beside the wordmark, in Ukrainian or French, need
+   1290 px at the full rhythm. The version gives way first, then the
+   rhythm; below 1200 the links go under the hamburger. */
+@media (max-width: 1320px) {
+  .nav-version { display: none; }
+  .nav-links, .nav-menu { gap: 28px; }
+}
 /* Three download cards need room the tablet width does not have — they
    stack earlier than everything else on the page. */
 @media (max-width: 1100px) {
   .paths-grid { grid-template-columns: 1fr; gap: 48px; }
   .two-apps-grid { grid-template-columns: 1fr; gap: 40px; }
-  /* Just above the hamburger the row is tight in the longer languages —
-     German and Russian spend a third more on the same four words. The
-     rhythm gives way before the words have to. */
-  .nav-links, .nav-menu { gap: 24px; }
 }
 
 @media (max-width: 900px) {
@@ -3197,12 +3199,13 @@ code {
   .callout { font-size: 22px; padding-left: 24px; margin: 32px 0; }
 }
 
-/* The nav collapses at 900, not 600 (user: "the menu is cut off at a small
+/* The nav collapses at 1200, not 600 (user: "the menu is cut off at a small
    size"). Three destinations fitted beside the wordmark down to a phone;
-   the fourth — Family — does not, and German and Russian run wider than
-   the English this used to be measured in. `js/main.js` shares this number
-   for the resize guard; move both together. */
-@media (max-width: 900px) {
+   the fourth — Family — did not below 900, and the fifth — Compared, in the
+   nav since 1.9.1 — not below 1200: Ukrainian and French run a third wider
+   than the English this used to be measured in. `js/main.js` shares this
+   number for the resize guard; move both together. */
+@media (max-width: 1200px) {
   .nav-toggle { display: flex; }
   /* nav-links stays an inline row: language button + hamburger side by side. */
   .nav-links { gap: 14px; }

@@ -8,9 +8,9 @@ ContinuousReader is an independent reading app by Oleksii Koshkin. It reads EPUB
 
 One picture explains the family: JustReader is the nightstand, PlainReader is the bookshelf, ContinuousReader is the whole library. WebReader and NanoReader take the family's reader beyond Apple.
 
-- **ContinuousReader** ($19.99, one-time) — full reading workspace: library with folders and global full-text search, iCloud sync, OPDS catalogs with watchers, mass import, reading statistics
-- **PlainReader** ($6.99, one-time) — a long shelf in named, coloured categories that fold away, each book in its own place with its own position; no collection to manage. Tags, a rating and several colours per book, ten facets (category, author, series, genre, colour, tag, language, recent…), conditions with and / or / not, OPDS browser, a searchable history
-- **JustReader** (free) — three active books; the closed ones go to a history of ten and load again in one tap. Books from a link. The same engine, typography, themes, translation and Read Aloud
+- **ContinuousReader** (free up to 25 books, then $19.99 once) — full reading workspace: library with folders and global full-text search, iCloud sync, OPDS catalogs with watchers, mass import, reading statistics
+- **PlainReader** (free up to 25 books, then $6.99 once) — a long shelf in named, coloured categories that fold away, each book in its own place with its own position; no collection to manage. Tags, a rating and several colours per book, ten facets (category, author, series, genre, colour, tag, language, recent…), conditions with and / or / not, OPDS browser, a searchable history
+- **JustReader** (free, completely and for good) — three active books; the closed ones go to a history of ten and load again in one tap. Books from a link. The same engine, typography, themes, translation and Read Aloud
 
 Beyond Apple:
 
