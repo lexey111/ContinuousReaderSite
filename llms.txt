@@ -76,7 +76,7 @@ The three Apple apps share the ReaderCore engine (local Swift Package), so the r
 - **1.7 highlights**: https://continuousreader.app/whats-new-1-7.html
 - **1.6 highlights**: https://continuousreader.app/whats-new-1-6.html
 - **1.5 highlights**: https://continuousreader.app/whats-new-1-5.html
-- **Privacy**: The apps have no analytics, telemetry or tracking. This website and WebReader count visits (Cloudflare Web Analytics, no cookies). Translation is on-device.
+- **Privacy**: The apps have no ads and no tracking; an anonymous settings snapshot (the look, which features are used, roughly how many books) is sent only with the reader’s consent, once per version. This website and WebReader count visits (Cloudflare Web Analytics, no cookies). Translation is on-device.
 - **Localization**: English + Russian, Ukrainian, Spanish, French, German (1000+ keys)
 - **Bundle IDs**: com.lexey111.ContinuousReader, com.lexey111.PlainReader, com.lexey111.JustReader
 

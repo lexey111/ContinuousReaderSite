@@ -5,10 +5,10 @@
 <script>try{var t=localStorage.getItem('cr-theme');if(t==='day'||t==='night')document.documentElement.dataset.theme=t}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title data-i18n="meta.privacy.title">Privacy Policy — ContinuousReader</title>
-<meta name="description" data-i18n-attr="content:meta.privacy.desc" content="ContinuousReader privacy policy. No analytics, no tracking, no telemetry. Your data is your own.">
+<meta name="description" data-i18n-attr="content:meta.privacy.desc" content="ContinuousReader privacy policy. No ads, no tracking; an anonymous settings snapshot only with your consent. Your data is your own.">
 <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
 <meta property="og:title" data-i18n-attr="content:meta.privacy.ogTitle" content="Privacy Policy — ContinuousReader">
-<meta property="og:description" data-i18n-attr="content:meta.privacy.ogDesc" content="No analytics, no tracking, no telemetry. Your data is your own.">
+<meta property="og:description" data-i18n-attr="content:meta.privacy.ogDesc" content="No ads, no tracking; an anonymous settings snapshot only with your consent. Your data is your own.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://continuousreader.app/img/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -76,7 +76,7 @@
     <div class="feature-body">
 
       <h3 data-i18n="privacy.short.h">The short version</h3>
-      <p data-i18n="privacy.short.p">ContinuousReader, PlainReader and JustReader do not collect, analyze, or sell any personal data. <strong>No analytics, no telemetry, no tracking, no advertising.</strong> Your data stays with you — on your own devices, in your own iCloud account if you turn on sync, and briefly in transit between your devices when sync hands a fresh reading position or a changed bookmark from one to another. Nothing else, nowhere else.</p>
+      <p data-i18n="privacy.short.p">ContinuousReader, PlainReader and JustReader do not collect, analyze, or sell any personal data. <strong>No ads, no tracking.</strong> An anonymous settings snapshot is sent only with your consent, and you can see exactly what is sent. Your data stays with you — on your own devices, in your own iCloud account if you turn on sync, and briefly in transit between your devices when sync hands a fresh reading position or a changed bookmark from one to another.</p>
 
       <h3 data-i18n="privacy.local.h">Data stored on your device</h3>
       <p data-i18n="privacy.local.p">
@@ -113,17 +113,19 @@
       </p>
 
       <h3 data-i18n="privacy.net.h">Network access</h3>
-      <p data-i18n="privacy.net.p1">
-        JustReader has essentially no network footprint — only URL import touches the network. PlainReader adds OPDS browsing, and nothing else. ContinuousReader uses the network for sync and OPDS browsing when those are enabled. Specifically:
-      </p>
+      <p data-i18n="privacy.net.p1">JustReader has essentially no network footprint — only URL import touches the network. PlainReader adds OPDS browsing. ContinuousReader uses the network for sync and OPDS browsing when those are enabled. With your consent, each app also sends an anonymous settings snapshot once per version. Specifically:</p>
       <ul class="feature-list feature-list--inline">
         <li data-i18n="privacy.net.li1"><strong>Sync</strong> is enabled (ContinuousReader only) — book files with their bookmarks go through Apple iCloud Drive, metadata through Apple iCloud Key-Value Store, and live updates of your position and bookmarks through a realtime channel between your devices, encrypted before they leave your device (see Sync, above, for what each path carries)</li>
         <li data-i18n="privacy.net.li2"><strong>OPDS catalog browsing</strong> (ContinuousReader and PlainReader) — you
           connect to third-party book catalogs you configure yourself</li>
         <li data-i18n="privacy.net.li3"><strong>URL import</strong> (all three apps) — when you drag a URL into
           the import dialog to download a book file</li>
+        <li data-i18n="privacy.net.li4"><strong>Anonymous settings snapshot</strong> (all three apps, only with your consent) — one short list per app version; see below</li>
       </ul>
       <p data-i18n="privacy.net.p2">During the act of reading, the only traffic is the sync of your position and bookmarks covered above. A position carries only a hashed book ID, a paragraph anchor, and a progress percentage; a bookmark carries the passage you marked and your note as well. Translation is on-device through Apple’s Translation framework — <strong>for translation, nothing ever leaves your device</strong>.</p>
+
+      <h3 data-i18n="privacy.census.h">Anonymous settings snapshot (with your consent)</h3>
+      <p data-i18n="privacy.census.p">The apps ask once; the switch is in each app’s settings. If you agreed, once per version the app sends a short anonymous list: your look and reading theme, which features you use and roughly how often, roughly how many books you have and in which formats, and the system version. No book titles, no names, nothing that points to you. The whole list is shown in the app: “What exactly?” beside the switch. A server receives the list and keeps only what was sent, with no tracking. Without your consent nothing is sent.</p>
 
       <h3 data-i18n="privacy.third.h">Third-party services</h3>
       <p data-i18n="privacy.third.p">The apps do not integrate any third-party analytics, crash reporting, advertising, or tracking services. The external dependencies are Apple’s own frameworks (iCloud, Translation), and — only when you turn on sync — Ably (a realtime relay for your reading position and bookmarks, which sees them only encrypted) and a Cloudflare Worker (which mints short-lived tokens that let your devices connect to that relay). Both know your account only as a random identifier we keep in your iCloud Keychain — never your name, email, or anything tied to your real identity. A bookmark’s message carries the book’s folder name and the passage you marked, encrypted on your device; neither service keeps the messages flowing through.</p>
@@ -148,11 +150,7 @@
       </p>
 
       <h3 data-i18n="privacy.changes.h">Changes to this policy</h3>
-      <p data-i18n="privacy.changes.p">
-        If this policy changes, the updated version will be posted here with
-        a new "Last updated" date. The apps themselves do not collect data, so
-        changes would only reflect new features (like optional cloud services).
-      </p>
+      <p data-i18n="privacy.changes.p">If this policy changes, the updated version will be posted here with a new "Last updated" date. The apps collect no personal data, so changes would only reflect new features (like optional cloud services).</p>
 
       <h3 data-i18n="privacy.contact.h">Contact</h3>
       <p data-i18n="privacy.contact.p">

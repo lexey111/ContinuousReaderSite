@@ -1420,7 +1420,7 @@ const translations = {
     'download.included.li1':      '<strong>Universal Purchase</strong> — buy on any platform, use on all three (Mac, iPad, iPhone), on as many of your devices as you own.',
     'download.included.li2':      '<strong>One payment, then nothing</strong> — no subscription, no upsells. The app has one in-app purchase, and it removes the 25-book limit.',
     'download.included.li3':      '<strong>Free updates for the lifetime of the current major version</strong> — bug fixes, new themes, new features.',
-    'download.included.li4': '<strong>No ads, no telemetry, no analytics</strong> — and nothing sold to anyone. Nothing about your reading leaves your device; with sync on, it travels only between your own devices: through your iCloud and a relay that sees them only encrypted.',
+    'download.included.li4': '<strong>No ads, no tracking</strong> — and nothing sold to anyone. An anonymous settings snapshot is sent only with your consent. Nothing about your reading leaves your device; with sync on, it travels only between your own devices: through your iCloud and a relay that sees them only encrypted.',
     'download.included.li6':  '<strong>iCloud sync</strong> <em>(ContinuousReader)</em> — positions, bookmarks, notes and library metadata follow every device on your Apple ID; book files ride iCloud Drive. Neither the “shelf” nor the “nightstand” syncs — see the <a href="#faq">FAQ</a> for how much storage it needs.',
     'download.included.note':     'When a major version requires a paid upgrade (<em>not planned for a long time</em>), <strong>you’ll know well in advance</strong> and it will be optional — your current version keeps working.',
 
@@ -1569,7 +1569,7 @@ const translations = {
     'download.faq.q10':           'What happens if I stop using <em>iCloud</em>?',
     'download.faq.a10':           'Your library keeps working locally — sync is just one option, not a requirement. Without iCloud, devices simply don’t sync; each keeps its own state, and you can run ContinuousReader entirely offline. Turning sync on and off is built in. On Mac you can also point the library at any folder, keep separate local libraries — each behind a guided step that shows what will move before it moves. The library folder is self-contained, so copying it anywhere is a complete backup.',
     'download.faq.q11':           'What about <em>privacy</em>?',
-    'download.faq.a11':           'No analytics, no telemetry, no tracking. Translation runs on-device through Apple’s framework. The only network traffic while reading is the optional sync of your position and bookmarks between your own devices — see the <a href="privacy.html">Privacy policy</a> for the full breakdown. <em>Your data is your own.</em>',
+    'download.faq.a11':           'No ads, no tracking. An anonymous settings snapshot is sent only with your consent, and you can see exactly what is sent. Translation runs on-device through Apple’s framework. The only network traffic while reading is the optional sync of your position and bookmarks between your own devices — see the <a href="privacy.html">Privacy policy</a> for the full breakdown. <em>Your data is your own.</em>',
     'download.faq.q13': 'Is there a version for <em>Android, Linux or Windows</em>?',
     'download.faq.a13.p1': 'Yes, a simpler one. <a href="nanoreader.html">NanoReader</a> is a free program for Windows, Linux and Mac, for three books at once. Currently a beta. <a href="web-reader.html">WebReader</a> opens in any browser, Android’s too, with nothing to install.',
     'download.faq.a13.p2': 'Both read with the family’s engine. The library, the shelf, sync, translation and Read Aloud stay with the apps for Apple.',
@@ -1656,16 +1656,16 @@ const translations = {
     // PRIVACY
     // ============================================================
     'meta.privacy.title':   'Privacy Policy — ContinuousReader',
-    'meta.privacy.desc':    'ContinuousReader privacy policy. No analytics, no tracking, no telemetry. Your data is your own.',
+    'meta.privacy.desc':    'ContinuousReader privacy policy. No ads, no tracking; an anonymous settings snapshot only with your consent. Your data is your own.',
     'meta.privacy.ogTitle': 'Privacy Policy — ContinuousReader',
-    'meta.privacy.ogDesc':  'No analytics, no tracking, no telemetry. Your data is your own.',
+    'meta.privacy.ogDesc':  'No ads, no tracking; an anonymous settings snapshot only with your consent. Your data is your own.',
 
     'privacy.header.eyebrow':  'Your data, your devices',
     'privacy.header.title':    'Privacy <em>Policy</em>',
     'privacy.header.subtitle': 'Last updated: December 2026',
 
     'privacy.short.h':         'The short version',
-    'privacy.short.p':         'ContinuousReader, PlainReader and JustReader do not collect, analyze, or sell any personal data. <strong>No analytics, no telemetry, no tracking, no advertising.</strong> Your data stays with you — on your own devices, in your own iCloud account if you turn on sync, and briefly in transit between your devices when sync hands a fresh reading position or a changed bookmark from one to another. Nothing else, nowhere else.',
+    'privacy.short.p':         'ContinuousReader, PlainReader and JustReader do not collect, analyze, or sell any personal data. <strong>No ads, no tracking.</strong> An anonymous settings snapshot is sent only with your consent, and you can see exactly what is sent. Your data stays with you — on your own devices, in your own iCloud account if you turn on sync, and briefly in transit between your devices when sync hands a fresh reading position or a changed bookmark from one to another.',
     'privacy.local.h':         'Data stored on your device',
     'privacy.local.p':         'All app data is stored locally on your device:',
     'privacy.local.li1':       '<strong>Books</strong> — converted to HTML and stored in your app’s Documents directory. You can browse these files in Finder.',
@@ -1679,11 +1679,14 @@ const translations = {
     'privacy.cloud.li3': '<strong>In flight, between your devices</strong> — when you turn a page, the new position is relayed to your other devices through a realtime channel. A position message contains a hashed book identifier, a paragraph anchor inside the book, and a progress percentage. When you add, change or remove a bookmark, it travels the same way, so that it shows on your other device in a second rather than in minutes: the name of the book’s folder (its author and title), the place, the colour, the marked passage and your note to it. Both are encrypted on your devices with a key kept in your iCloud Keychain, so the relay sees only ciphertext. While one of your devices still runs 1.8 or 1.9, which has no such key, messages go as before, encrypted in transit only: update all your devices. Messages pass through and are not kept on the channel beyond the short time a reconnection needs. The relay is operated by Ably; tokens that let your devices connect to it are minted by a small Cloudflare Worker. Your account is known to both only as a randomly generated identifier we keep in your iCloud Keychain.',
     'privacy.cloud.p2':        'You can disable sync at any time; your library continues to work locally on each device.',
     'privacy.net.h':           'Network access',
-    'privacy.net.p1':          'JustReader has essentially no network footprint — only URL import touches the network. PlainReader adds OPDS browsing, and nothing else. ContinuousReader uses the network for sync and OPDS browsing when those are enabled. Specifically:',
+    'privacy.net.p1':          'JustReader has essentially no network footprint — only URL import touches the network. PlainReader adds OPDS browsing. ContinuousReader uses the network for sync and OPDS browsing when those are enabled. With your consent, each app also sends an anonymous settings snapshot once per version. Specifically:',
     'privacy.net.li1': '<strong>Sync</strong> is enabled (ContinuousReader only) — book files with their bookmarks go through Apple iCloud Drive, metadata through Apple iCloud Key-Value Store, and live updates of your position and bookmarks through a realtime channel between your devices, encrypted before they leave your device (see Sync, above, for what each path carries)',
     'privacy.net.li2':         '<strong>OPDS catalog browsing</strong> (ContinuousReader and PlainReader) — when you open a catalog, the app talks to that catalog’s server and to nobody else',
     'privacy.net.li3':         '<strong>URL import</strong> (all three apps) — when you drag a URL into the import dialog to download a book file',
+    'privacy.net.li4':         '<strong>Anonymous settings snapshot</strong> (all three apps, only with your consent) — one short list per app version; see below',
     'privacy.net.p2': 'During the act of reading, the only traffic is the sync of your position and bookmarks covered above. A position carries only a hashed book ID, a paragraph anchor, and a progress percentage; a bookmark carries the passage you marked and your note as well. Translation is on-device through Apple’s Translation framework — <strong>for translation, nothing ever leaves your device</strong>.',
+    'privacy.census.h':         'Anonymous settings snapshot (with your consent)',
+    'privacy.census.p':         'The apps ask once; the switch is in each app’s settings. If you agreed, once per version the app sends a short anonymous list: your look and reading theme, which features you use and roughly how often, roughly how many books you have and in which formats, and the system version. No book titles, no names, nothing that points to you. The whole list is shown in the app: “What exactly?” beside the switch. A server receives the list and keeps only what was sent, with no tracking. Without your consent nothing is sent.',
     'privacy.third.h':         'Third-party services',
     'privacy.third.p': 'The apps do not integrate any third-party analytics, crash reporting, advertising, or tracking services. The external dependencies are Apple’s own frameworks (iCloud, Translation), and — only when you turn on sync — Ably (a realtime relay for your reading position and bookmarks, which sees them only encrypted) and a Cloudflare Worker (which mints short-lived tokens that let your devices connect to that relay). Both know your account only as a random identifier we keep in your iCloud Keychain — never your name, email, or anything tied to your real identity. A bookmark’s message carries the book’s folder name and the passage you marked, encrypted on your device; neither service keeps the messages flowing through.',
     'privacy.web.h':           'This website and WebReader',
@@ -1691,7 +1694,7 @@ const translations = {
     'privacy.kids.h':          'Children’s privacy',
     'privacy.kids.p':          'The apps do not collect personal information from anyone, including children under 13.',
     'privacy.changes.h':       'Changes to this policy',
-    'privacy.changes.p':       'If this policy changes, the updated version will be posted here with a new "Last updated" date. The apps themselves do not collect data, so changes would only reflect new features (like optional cloud services).',
+    'privacy.changes.p':       'If this policy changes, the updated version will be posted here with a new "Last updated" date. The apps collect no personal data, so changes would only reflect new features (like optional cloud services).',
     'privacy.contact.h':       'Contact',
     'privacy.contact.p':       'Questions about privacy: <a href="mailto:hello@continuousreader.app">hello@continuousreader.app</a>',
 
@@ -2692,16 +2695,16 @@ const translations = {
 
     // ---------- Privacy page ----------
     'meta.privacy.title':   'Политика конфиденциальности — ContinuousReader',
-    'meta.privacy.desc':    'Политика конфиденциальности ContinuousReader. Никакой аналитики, никакого трекинга, никакой телеметрии. Ваши данные принадлежат только вам.',
+    'meta.privacy.desc':    'Политика конфиденциальности ContinuousReader. Без рекламы и трекинга; анонимная статистика настроек — только с вашего согласия. Ваши данные принадлежат только вам.',
     'meta.privacy.ogTitle': 'Политика конфиденциальности — ContinuousReader',
-    'meta.privacy.ogDesc':  'Никакой аналитики, никакого трекинга, никакой телеметрии. Ваши данные принадлежат только вам.',
+    'meta.privacy.ogDesc':  'Без рекламы и трекинга; анонимная статистика настроек — только с вашего согласия. Ваши данные принадлежат только вам.',
 
     'privacy.header.eyebrow':  'Ваши данные, ваши устройства',
     'privacy.header.title':    'Политика <em>конфиденциальности</em>',
     'privacy.header.subtitle': 'Обновлено: декабрь 2026',
 
     'privacy.short.h':         'Коротко',
-    'privacy.short.p':         'ContinuousReader, PlainReader и JustReader не собирают, не анализируют и не продают никаких персональных данных. <strong>Никакой аналитики, никакой телеметрии, никакого трекинга, никакой рекламы.</strong> Ваши данные остаются с вами — на ваших собственных устройствах, в вашем собственном iCloud-аккаунте, если вы включили синхронизацию, и кратковременно «в полёте» между вашими устройствами, когда синхронизация передаёт свежую позицию чтения или изменённую закладку с одного устройства на другое. Больше нигде и ничего.',
+    'privacy.short.p':         'ContinuousReader, PlainReader и JustReader не собирают, не анализируют и не продают никаких персональных данных. <strong>Без рекламы и трекинга.</strong> Анонимная статистика настроек отправляется только с вашего согласия, и вы видите, что именно отправляется. Ваши данные остаются с вами — на ваших собственных устройствах, в вашем собственном iCloud-аккаунте, если вы включили синхронизацию, и кратковременно «в полёте» между вашими устройствами, когда синхронизация передаёт свежую позицию чтения или изменённую закладку с одного устройства на другое.',
 
     'privacy.local.h':         'Данные на вашем устройстве',
     'privacy.local.p':         'Все данные приложения хранятся локально на вашем устройстве:',
@@ -2718,11 +2721,14 @@ const translations = {
     'privacy.cloud.p2':        'Синхронизацию можно выключить в любой момент; библиотека продолжит работать локально на каждом устройстве.',
 
     'privacy.net.h':           'Доступ в сеть',
-    'privacy.net.p1':          'JustReader практически не использует сеть — только импорт книг по URL обращается к сети. PlainReader добавляет просмотр OPDS — и больше ничего. ContinuousReader использует сеть для синхронизации и просмотра OPDS-каталогов, когда они включены. Конкретно:',
+    'privacy.net.p1':          'JustReader практически не использует сеть — только импорт книг по URL обращается к сети. PlainReader добавляет просмотр OPDS. ContinuousReader использует сеть для синхронизации и просмотра OPDS-каталогов, когда они включены. С вашего согласия каждое приложение раз в версию отправляет анонимную статистику настроек. Конкретно:',
     'privacy.net.li1': '<strong>Синхронизация</strong> включена (только ContinuousReader) — файлы книг с их закладками идут через Apple iCloud Drive, метаданные — через Apple iCloud Key-Value Store, а живые обновления позиции и закладок — через realtime-канал между вашими устройствами; сообщения шифруются ещё на устройстве (см. «Синхронизация» выше для деталей по каждому маршруту)',
     'privacy.net.li2':         '<strong>Просмотр каталогов OPDS</strong> (ContinuousReader и PlainReader) — когда вы открываете каталог, приложение обращается к серверу этого каталога и больше ни к кому',
     'privacy.net.li3':         '<strong>Импорт по URL</strong> (все три приложения) — когда вы перетаскиваете URL в диалог импорта, чтобы скачать файл книги',
+    'privacy.net.li4':         '<strong>Анонимная статистика настроек</strong> (все три приложения, только с вашего согласия) — один короткий список на версию приложения; подробности ниже',
     'privacy.net.p2': 'Во время самого чтения единственный сетевой трафик — это синхронизация позиции и закладок, описанная выше. Позиция передаёт только хэшированный идентификатор книги, якорь абзаца и процент прочитанного; закладка — ещё и отмеченный вами фрагмент и заметку к нему. Перевод работает on-device через Apple Translation framework — <strong>для перевода ничто не покидает ваше устройство</strong>.',
+    'privacy.census.h':         'Анонимная статистика настроек (по согласию)',
+    'privacy.census.p':         'Приложения спрашивают один раз; выключатель есть в настройках каждого из них. Если вы согласились, раз в версию приложение отправляет короткий анонимный список: какой вид и тема чтения у вас стоят, какими функциями вы пользуетесь и примерно как часто, сколько примерно у вас книг и в каких форматах, версия системы. Без названий книг, без имён, без всего, что указывает на вас. Весь список виден в приложении: «Что именно?» рядом с выключателем. Список принимает сервер и хранит только переданные данные, без трекинга. Без согласия не отправляется ничего.',
 
     'privacy.third.h':         'Сторонние сервисы',
     'privacy.third.p': 'Приложения не интегрируют сторонней аналитики, отчётов о падениях, рекламы и трекинга. Внешние зависимости — собственные Apple-фреймворки (iCloud, Translation), и — только при включённой синхронизации — Ably (realtime-канал для вашей позиции чтения и закладок; он видит их только зашифрованными) и Cloudflare Worker (выпускающий короткоживущие токены, чтобы ваши устройства могли подключаться к этому каналу). Оба знают ваш аккаунт только как случайный идентификатор, хранящийся в вашем iCloud Keychain — никогда ваше имя, email или что-либо привязанное к вашей реальной личности. Сообщение о закладке несёт имя папки книги и отмеченный вами фрагмент, зашифрованные на вашем устройстве; ни один из сервисов не хранит проходящие сообщения.',
@@ -2733,7 +2739,7 @@ const translations = {
     'privacy.kids.p':          'Приложения не собирают персональную информацию ни от кого, включая детей до 13 лет.',
 
     'privacy.changes.h':       'Изменения в этой политике',
-    'privacy.changes.p':       'Если эта политика изменится, обновлённая версия появится здесь с новой датой «Обновлено». Сами приложения данные не собирают, так что изменения будут отражать только новые функции (например, опциональные облачные сервисы).',
+    'privacy.changes.p':       'Если эта политика изменится, обновлённая версия появится здесь с новой датой «Обновлено». Персональных данных приложения не собирают, так что изменения будут отражать только новые функции (например, опциональные облачные сервисы).',
 
     'privacy.contact.h':       'Связь',
     'privacy.contact.p':       'Вопросы по конфиденциальности: <a href="mailto:hello@continuousreader.app">hello@continuousreader.app</a>',
@@ -2769,7 +2775,7 @@ const translations = {
     'download.included.li1':      '<strong>Универсальная покупка</strong> — покупаете на любой платформе, пользуетесь на всех трёх (Mac, iPad, iPhone), на скольких угодно своих устройствах.',
     'download.included.li2':      '<strong>Один платёж — и всё</strong>: ни подписки, ни допродаж. Покупка в приложении одна, она снимает лимит в 25 книг.',
     'download.included.li3':      '<strong>Бесплатные обновления в пределах текущей мажорной версии</strong> — исправления, новые темы, новые возможности.',
-    'download.included.li4': '<strong>Ни рекламы, ни телеметрии, ни аналитики</strong> — и ничего никому не продаётся. Про ваше чтение с устройства не уходит ничего; с включённой синхронизацией данные ходят только между вашими устройствами: через ваш iCloud и канал, который видит их только зашифрованными.',
+    'download.included.li4': '<strong>Ни рекламы, ни трекинга</strong> — и ничего никому не продаётся. Анонимная статистика настроек отправляется только с вашего согласия. Про ваше чтение с устройства не уходит ничего; с включённой синхронизацией данные ходят только между вашими устройствами: через ваш iCloud и канал, который видит их только зашифрованными.',
     'download.included.li6':  '<strong>Синхронизация iCloud</strong> <em>(ContinuousReader)</em> — позиции, закладки, заметки и метаданные библиотеки следуют за каждым устройством с вашим Apple ID; файлы книг едут через iCloud Drive. Ни «полка», ни «тумбочка» не синхронизируются — сколько нужно места, смотрите в <a href="#faq">FAQ</a>.',
     'download.included.note':     'Когда мажорная версия потребует платного апгрейда (<em>ещё долго не планируется</em>), <strong>вы узнаете об этом заранее</strong>, и решение будет добровольным — текущая версия продолжит работать.',
 
@@ -2918,7 +2924,7 @@ const translations = {
     'download.faq.q10':           'Что будет, если я <em>откажусь от iCloud</em>?',
     'download.faq.a10':           'Ваша библиотека продолжит работать локально — синхронизация это лишь один из режимов, а не обязательный. Без iCloud устройства просто не синхронизируются; каждое поддерживает своё состояние, и ContinuousReader полностью работоспособен офлайн. Включение и выключение синхронизации, а на Mac — ещё и выбор любой папки под библиотеку и отдельные локальные библиотеки — всё это штатные средства, каждое с пошаговым мастером, который показывает, что куда переедет, прежде чем что-либо трогать. Папка библиотеки самодостаточна, поэтому её копия в любом месте — это полная резервная копия.',
     'download.faq.q11':           'Что насчёт <em>приватности</em>?',
-    'download.faq.a11':           'Никакой аналитики, никакой телеметрии, никакого трекинга. Перевод работает on-device через Apple-фреймворк. Единственный сетевой трафик во время чтения — это опциональная синхронизация позиции и закладок между вашими собственными устройствами — см. страницу <a href="privacy.html">Конфиденциальность</a> для полного описания. <em>Ваши данные принадлежат только вам.</em>',
+    'download.faq.a11':           'Без рекламы и трекинга. Анонимная статистика настроек отправляется только с вашего согласия, и вы видите, что именно отправляется. Перевод работает on-device через Apple-фреймворк. Единственный сетевой трафик во время чтения — это опциональная синхронизация позиции и закладок между вашими собственными устройствами — см. страницу <a href="privacy.html">Конфиденциальность</a> для полного описания. <em>Ваши данные принадлежат только вам.</em>',
     'download.faq.q13': 'Есть ли версия для <em>Android, Linux или Windows</em>?',
     'download.faq.a13.p1': 'Да, попроще. <a href="nanoreader.html">NanoReader</a> — бесплатная программа для Windows, Linux и Mac, на три книги сразу. Сейчас это бета. <a href="web-reader.html">WebReader</a> открывается в любом браузере, в том числе на Android, и ставить ничего не надо.',
     'download.faq.a13.p2': 'Обе читают на движке семейства. Библиотека, полка, синхронизация, перевод и чтение вслух остаются в приложениях для Apple.',
@@ -4457,16 +4463,16 @@ const translations = {
 
     // ---------- Privacy page ----------
     'meta.privacy.title':   'Політика конфіденційності — ContinuousReader',
-    'meta.privacy.desc':    'Політика конфіденційності ContinuousReader. Жодної аналітики, жодного трекінгу, жодної телеметрії. Ваші дані належать тільки вам.',
+    'meta.privacy.desc':    'Політика конфіденційності ContinuousReader. Без реклами та стеження; анонімна статистика налаштувань — лише за вашою згодою. Ваші дані належать тільки вам.',
     'meta.privacy.ogTitle': 'Політика конфіденційності — ContinuousReader',
-    'meta.privacy.ogDesc':  'Жодної аналітики, жодного трекінгу, жодної телеметрії. Ваші дані належать тільки вам.',
+    'meta.privacy.ogDesc':  'Без реклами та стеження; анонімна статистика налаштувань — лише за вашою згодою. Ваші дані належать тільки вам.',
 
     'privacy.header.eyebrow':  'Ваші дані, ваші пристрої',
     'privacy.header.title':    'Політика <em>конфіденційності</em>',
     'privacy.header.subtitle': 'Оновлено: грудень 2026',
 
     'privacy.short.h':         'Коротко',
-    'privacy.short.p':         'ContinuousReader, PlainReader і JustReader не збирають, не аналізують і не продають жодних персональних даних. <strong>Жодної аналітики, жодної телеметрії, жодного трекінгу, жодної реклами.</strong> Ваші дані залишаються з вами — на ваших власних пристроях, у вашому власному iCloud-акаунті, якщо ви ввімкнули синхронізацію, і коротко «в польоті» між вашими пристроями, коли синхронізація передає свіжу позицію читання або змінену закладку з одного на інший. Більше ніде і нічого.',
+    'privacy.short.p':         'ContinuousReader, PlainReader і JustReader не збирають, не аналізують і не продають жодних персональних даних. <strong>Без реклами та стеження.</strong> Анонімна статистика налаштувань надсилається лише за вашою згодою, і ви бачите, що саме надсилається. Ваші дані залишаються з вами — на ваших власних пристроях, у вашому власному iCloud-акаунті, якщо ви ввімкнули синхронізацію, і коротко «в польоті» між вашими пристроями, коли синхронізація передає свіжу позицію читання або змінену закладку з одного на інший.',
 
     'privacy.local.h':         'Дані на вашому пристрої',
     'privacy.local.p':         'Усі дані застосунку зберігаються локально на вашому пристрої:',
@@ -4483,11 +4489,14 @@ const translations = {
     'privacy.cloud.p2':        'Синхронізацію можна вимкнути в будь-який момент; бібліотека продовжить працювати локально на кожному пристрої.',
 
     'privacy.net.h':           'Доступ до мережі',
-    'privacy.net.p1':          'JustReader практично не використовує мережу — лише імпорт книг за URL звертається до мережі. PlainReader додає перегляд OPDS — і більше нічого. ContinuousReader використовує мережу для синхронізації та перегляду OPDS-каталогів, коли вони ввімкнені. Конкретно:',
+    'privacy.net.p1':          'JustReader практично не використовує мережу — лише імпорт книг за URL звертається до мережі. PlainReader додає перегляд OPDS. ContinuousReader використовує мережу для синхронізації та перегляду OPDS-каталогів, коли вони ввімкнені. За вашою згодою кожен застосунок раз на версію надсилає анонімну статистику налаштувань. Конкретно:',
     'privacy.net.li1': '<strong>Синхронізація</strong> ввімкнена (лише ContinuousReader) — файли книг із їхніми закладками йдуть через Apple iCloud Drive, метадані — через Apple iCloud Key-Value Store, а живі оновлення позиції й закладок — через realtime-канал між вашими пристроями; повідомлення шифруються ще на пристрої (див. «Синхронізація» вище для деталей по кожному маршруту)',
     'privacy.net.li2':         '<strong>Перегляд каталогів OPDS</strong> (ContinuousReader і PlainReader) — коли ви відкриваєте каталог, застосунок звертається до сервера цього каталогу й більше ні до кого',
     'privacy.net.li3':         '<strong>Імпорт за URL</strong> (усі три застосунки) — коли ви перетягуєте URL у діалог імпорту, щоб завантажити файл книги',
+    'privacy.net.li4':         '<strong>Анонімна статистика налаштувань</strong> (усі три застосунки, лише за вашою згодою) — один короткий список на версію застосунку; докладніше нижче',
     'privacy.net.p2': 'Під час самого читання єдиний мережевий трафік — це синхронізація позиції й закладок, описана вище. Позиція передає лише хешований ідентифікатор книги, якір абзацу та відсоток прочитаного; закладка — ще й позначений вами фрагмент і нотатку до нього. Переклад працює on-device через Apple Translation framework — <strong>для перекладу ніщо не покидає ваш пристрій</strong>.',
+    'privacy.census.h':         'Анонімна статистика налаштувань (за згодою)',
+    'privacy.census.p':         'Застосунки питають один раз; вимикач є в налаштуваннях кожного з них. Якщо ви погодилися, раз на версію застосунок надсилає короткий анонімний список: який вигляд і тема читання у вас стоять, якими функціями ви користуєтеся і приблизно як часто, скільки приблизно у вас книжок і в яких форматах, версія системи. Без назв книжок, без імен, без усього, що вказує на вас. Увесь список видно в застосунку: «Що саме?» поруч із вимикачем. Список приймає сервер і зберігає лише передані дані, без стеження. Без згоди не надсилається нічого.',
 
     'privacy.third.h':         'Сторонні сервіси',
     'privacy.third.p': 'Застосунки не інтегрують сторонньої аналітики, звітів про збої, реклами і трекінгу. Зовнішні залежності — власні Apple-фреймворки (iCloud, Translation), і — лише при ввімкненій синхронізації — Ably (realtime-канал для вашої позиції читання й закладок; він бачить їх лише зашифрованими) та Cloudflare Worker (що випускає короткоживучі токени, аби ваші пристрої могли підключатися до цього каналу). Обидва знають ваш акаунт лише як випадковий ідентифікатор, що зберігається у вашому iCloud Keychain — ніколи ваше імʼя, email або щось привʼязане до вашої реальної особистості. Повідомлення про закладку несе назву теки книги й позначений вами фрагмент, зашифровані на вашому пристрої; жоден із сервісів не зберігає повідомлення, що проходять.',
@@ -4498,7 +4507,7 @@ const translations = {
     'privacy.kids.p':          'Застосунки не збирають персональну інформацію ні від кого, включно з дітьми до 13 років.',
 
     'privacy.changes.h':       'Зміни в цій політиці',
-    'privacy.changes.p':       'Якщо ця політика зміниться, оновлена версія зʼявиться тут із новою датою «Оновлено». Самі застосунки даних не збирають, тож зміни відображатимуть лише нові функції (наприклад, опційні хмарні сервіси).',
+    'privacy.changes.p':       'Якщо ця політика зміниться, оновлена версія зʼявиться тут із новою датою «Оновлено». Персональних даних застосунки не збирають, тож зміни відображатимуть лише нові функції (наприклад, опційні хмарні сервіси).',
 
     'privacy.contact.h':       'Звʼязок',
     'privacy.contact.p':       'Питання щодо конфіденційності: <a href="mailto:hello@continuousreader.app">hello@continuousreader.app</a>',
@@ -4534,7 +4543,7 @@ const translations = {
     'download.included.li1':      '<strong>Універсальна покупка</strong> — купуєте на будь-якій платформі, користуєтесь на всіх трьох (Mac, iPad, iPhone), на скількох завгодно своїх пристроях.',
     'download.included.li2':      '<strong>Один платіж — і все</strong>: ні передплати, ні допродажів. Покупка в застосунку одна, вона знімає ліміт у 25 книг.',
     'download.included.li3':      '<strong>Безкоштовні оновлення в межах поточної мажорної версії</strong> — виправлення, нові теми, нові можливості.',
-    'download.included.li4': '<strong>Ні реклами, ні телеметрії, ні аналітики</strong> — і нічого нікому не продається. Про ваше читання з пристрою не йде нічого; з увімкненою синхронізацією дані ходять лише між вашими пристроями: через ваш iCloud і канал, який бачить їх лише зашифрованими.',
+    'download.included.li4': '<strong>Ні реклами, ні стеження</strong> — і нічого нікому не продається. Анонімна статистика налаштувань надсилається лише за вашою згодою. Про ваше читання з пристрою не йде нічого; з увімкненою синхронізацією дані ходять лише між вашими пристроями: через ваш iCloud і канал, який бачить їх лише зашифрованими.',
     'download.included.li6':  '<strong>Синхронізація iCloud</strong> <em>(ContinuousReader)</em> — позиції, закладки, нотатки й метадані бібліотеки йдуть за кожним пристроєм з вашим Apple ID; файли книг їдуть через iCloud Drive. Ні «полиця», ні «тумбочка» не синхронізуються — скільки потрібно місця, дивіться у <a href="#faq">FAQ</a>.',
     'download.included.note':     'Коли мажорна версія потребуватиме платного апґрейду (<em>найближчим часом не планується</em>), <strong>ви дізнаєтеся про це заздалегідь</strong>, і рішення буде добровільним — поточна версія продовжить працювати.',
 
@@ -4683,7 +4692,7 @@ const translations = {
     'download.faq.q10':           'Що буде, якщо я <em>відмовлюся від iCloud</em>?',
     'download.faq.a10':           'Ваша бібліотека продовжить працювати локально — синхронізація — це лише один із режимів, а не обовʼязковий. Без iCloud пристрої просто не синхронізуються; кожен підтримує свій стан, і ContinuousReader повністю працездатний офлайн. Увімкнення й вимкнення синхронізації, а на Mac — ще й вибір будь-якої папки під бібліотеку та окремі локальні бібліотеки — усе це штатні засоби, кожен із покроковим майстром, що показує, що куди переїде, перш ніж щось чіпати. Папка бібліотеки самодостатня, тож її копія в будь-якому місці — це повна резервна копія.',
     'download.faq.q11':           'Що щодо <em>приватності</em>?',
-    'download.faq.a11':           'Жодної аналітики, жодної телеметрії, жодного трекінгу. Переклад працює on-device через Apple-фреймворк. Єдиний мережевий трафік під час читання — це опційна синхронізація позиції й закладок між вашими власними пристроями — див. сторінку <a href="privacy.html">Конфіденційність</a> для повного опису. <em>Ваші дані належать тільки вам.</em>',
+    'download.faq.a11':           'Без реклами та стеження. Анонімна статистика налаштувань надсилається лише за вашою згодою, і ви бачите, що саме надсилається. Переклад працює on-device через Apple-фреймворк. Єдиний мережевий трафік під час читання — це опційна синхронізація позиції й закладок між вашими власними пристроями — див. сторінку <a href="privacy.html">Конфіденційність</a> для повного опису. <em>Ваші дані належать тільки вам.</em>',
     'download.faq.q13': 'Чи є версія для <em>Android, Linux або Windows</em>?',
     'download.faq.a13.p1': 'Так, простіша. <a href="nanoreader.html">NanoReader</a> — програма для Windows, Linux і Mac: три активні книги, позначки й нотатки, журнал і статистика. Безкоштовно. Зараз це бета. <a href="web-reader.html">WebReader</a> відкривається в будь-якому браузері, зокрема на Android, і нічого не треба встановлювати.',
     'download.faq.a13.p2': 'Обидві читають на рушії родини. Бібліотека, полиця, синхронізація, переклад і читання вголос лишаються в застосунках для Apple.',
@@ -6220,16 +6229,16 @@ const translations = {
 
     // ---------- Privacy page ----------
     'meta.privacy.title':   'Política de privacidad — ContinuousReader',
-    'meta.privacy.desc':    'Política de privacidad de ContinuousReader. Sin analíticas, sin rastreo, sin telemetría. Tus datos son tuyos.',
+    'meta.privacy.desc':    'Política de privacidad de ContinuousReader. Sin anuncios y sin rastreo; un resumen anónimo de ajustes solo con tu consentimiento. Tus datos son tuyos.',
     'meta.privacy.ogTitle': 'Política de privacidad — ContinuousReader',
-    'meta.privacy.ogDesc':  'Sin analíticas, sin rastreo, sin telemetría. Tus datos son tuyos.',
+    'meta.privacy.ogDesc':  'Sin anuncios y sin rastreo; un resumen anónimo de ajustes solo con tu consentimiento. Tus datos son tuyos.',
 
     'privacy.header.eyebrow':  'Tus datos, tus dispositivos',
     'privacy.header.title':    'Política de <em>privacidad</em>',
     'privacy.header.subtitle': 'Última actualización: diciembre de 2026',
 
     'privacy.short.h':         'La versión corta',
-    'privacy.short.p':         'ContinuousReader, PlainReader y JustReader no recopilan, analizan ni venden ningún dato personal. <strong>Sin analíticas, sin telemetría, sin rastreo, sin publicidad.</strong> Tus datos se quedan contigo: en tus dispositivos, en tu propia cuenta de iCloud si activas la sincronización, y brevemente en tránsito entre tus dispositivos cuando la sincronización pasa una posición nueva o un marcador cambiado.',
+    'privacy.short.p':         'ContinuousReader, PlainReader y JustReader no recopilan, analizan ni venden ningún dato personal. <strong>Sin anuncios y sin rastreo.</strong> Un resumen anónimo de ajustes se envía solo con tu consentimiento, y puedes ver exactamente qué se envía. Tus datos se quedan contigo: en tus dispositivos, en tu propia cuenta de iCloud si activas la sincronización, y brevemente en tránsito entre tus dispositivos cuando la sincronización pasa una posición nueva o un marcador cambiado.',
 
     'privacy.local.h':         'Datos almacenados en tu dispositivo',
     'privacy.local.p':         'Todos los datos de la app se almacenan localmente en tu dispositivo:',
@@ -6246,11 +6255,14 @@ const translations = {
     'privacy.cloud.p2':        'Puedes desactivar la sincronización en cualquier momento; tu biblioteca sigue funcionando localmente en cada dispositivo.',
 
     'privacy.net.h':           'Acceso a la red',
-    'privacy.net.p1':          'JustReader prácticamente no usa la red — solo la importación por URL accede a la red. PlainReader añade la navegación por OPDS, y nada más. ContinuousReader usa la red para sincronización y navegación de catálogos OPDS cuando las activas. En concreto:',
+    'privacy.net.p1':          'JustReader prácticamente no usa la red — solo la importación por URL accede a la red. PlainReader añade la navegación por OPDS. ContinuousReader usa la red para sincronización y navegación de catálogos OPDS cuando las activas. Con tu consentimiento, cada app envía además un resumen anónimo de ajustes una vez por versión. En concreto:',
     'privacy.net.li1': '<strong>La sincronización</strong> está activada (solo ContinuousReader) — los archivos de libros con sus marcadores van por Apple iCloud Drive, los metadatos por Apple iCloud Key-Value Store, y las actualizaciones en vivo de tu posición y tus marcadores por un canal en tiempo real entre tus dispositivos, cifrado ya en el dispositivo (ver Sincronización arriba para qué transporta cada vía)',
     'privacy.net.li2':         '<strong>Navegación por catálogos OPDS</strong> (ContinuousReader y PlainReader): cuando abres un catálogo, la app habla con el servidor de ese catálogo y con nadie más',
     'privacy.net.li3':         '<strong>Importación por URL</strong> (las tres apps) — cuando arrastras una URL al diálogo de importación para descargar un archivo de libro',
+    'privacy.net.li4':         '<strong>Resumen anónimo de ajustes</strong> (las tres apps, solo con tu consentimiento) — una breve lista por versión de la app; el detalle, más abajo',
     'privacy.net.p2': 'Durante la lectura propiamente dicha, el único tráfico es la sincronización de tu posición y tus marcadores descrita arriba. Una posición solo transporta un identificador hasheado del libro, un anclaje de párrafo y un porcentaje de progreso; un marcador lleva además el pasaje que marcaste y tu nota. La traducción usa el framework Translation de Apple en el dispositivo — <strong>para traducir, nada sale de tu dispositivo</strong>.',
+    'privacy.census.h':         'Resumen anónimo de ajustes (con tu consentimiento)',
+    'privacy.census.p':         'Las apps preguntan una sola vez; el interruptor está en los ajustes de cada una. Si aceptaste, una vez por versión la app envía una breve lista anónima: el aspecto y el tema de lectura, qué funciones usas y más o menos con qué frecuencia, cuántos libros tienes aproximadamente y en qué formatos, y la versión del sistema. Sin títulos de libros, sin nombres, nada que te identifique. La lista completa se ve en la app: «¿Qué exactamente?» junto al interruptor. Un servidor recibe la lista y guarda solo lo enviado, sin rastreo. Sin tu consentimiento no se envía nada.',
 
     'privacy.third.h':         'Servicios de terceros',
     'privacy.third.p': 'Las apps no integran ningún servicio de terceros de analíticas, informes de fallos, publicidad o rastreo. Las dependencias externas son los frameworks de Apple (iCloud, Translation), y — solo cuando activas la sincronización — Ably (un relay en tiempo real para tu posición de lectura y tus marcadores, que solo los ve cifrados) y un Cloudflare Worker (que emite tokens de corta duración que permiten a tus dispositivos conectarse a ese relay). Ambos conocen tu cuenta solo como un identificador aleatorio que guardamos en tu iCloud Keychain — nunca tu nombre, email o nada vinculado a tu identidad real. El mensaje de un marcador lleva el nombre de la carpeta del libro y el pasaje que marcaste, cifrados en tu dispositivo; ninguno de los dos servicios conserva los mensajes que pasan por ellos.',
@@ -6261,7 +6273,7 @@ const translations = {
     'privacy.kids.p':          'Las apps no recopilan información personal de nadie, incluidos menores de 13 años.',
 
     'privacy.changes.h':       'Cambios en esta política',
-    'privacy.changes.p':       'Si esta política cambia, la versión actualizada se publicará aquí con una nueva fecha de "Última actualización". Las propias apps no recopilan datos, así que los cambios solo reflejarían funciones nuevas (como servicios opcionales en la nube).',
+    'privacy.changes.p':       'Si esta política cambia, la versión actualizada se publicará aquí con una nueva fecha de "Última actualización". Las apps no recopilan datos personales, así que los cambios solo reflejarían funciones nuevas (como servicios opcionales en la nube).',
 
     'privacy.contact.h':       'Contacto',
     'privacy.contact.p':       'Preguntas sobre privacidad: <a href="mailto:hello@continuousreader.app">hello@continuousreader.app</a>',
@@ -6297,7 +6309,7 @@ const translations = {
     'download.included.li1':      '<strong>Compra universal</strong>: compra en cualquier plataforma y úsala en las tres (Mac, iPad, iPhone), en tantos dispositivos tuyos como quieras.',
     'download.included.li2':      '<strong>Un pago y ya está</strong>: sin suscripción, sin ventas adicionales. La app tiene una sola compra, y quita el límite de 25 libros.',
     'download.included.li3':      '<strong>Actualizaciones gratuitas durante toda la versión principal actual</strong>: correcciones, temas nuevos, funciones nuevas.',
-    'download.included.li4': '<strong>Sin anuncios, sin telemetría, sin analíticas</strong> — y nada se vende a nadie. Nada sobre tu lectura sale del dispositivo; con la sincronización activa, los datos viajan solo entre tus propios dispositivos: por tu iCloud y un relay que solo los ve cifrados.',
+    'download.included.li4': '<strong>Sin anuncios y sin rastreo</strong> — y nada se vende a nadie. Un resumen anónimo de ajustes se envía solo con tu consentimiento. Nada sobre tu lectura sale del dispositivo; con la sincronización activa, los datos viajan solo entre tus propios dispositivos: por tu iCloud y un relay que solo los ve cifrados.',
     'download.included.li6':  '<strong>Sincronización con iCloud</strong> <em>(ContinuousReader)</em>: posiciones, marcadores, notas y metadatos de la biblioteca siguen a todos los dispositivos de tu Apple ID; los archivos viajan por iCloud Drive. Ni la «estantería» ni la «mesilla» se sincronizan; consulta las <a href="#faq">preguntas frecuentes</a> para saber cuánto espacio necesita.',
     'download.included.note':     'Cuando una versión principal requiera una actualización de pago (<em>no previsto a corto plazo</em>), <strong>lo sabrás con bastante antelación</strong> y será opcional — tu versión actual seguirá funcionando.',
 
@@ -6446,7 +6458,7 @@ const translations = {
     'download.faq.q10':           '¿Qué pasa si <em>dejo de usar iCloud</em>?',
     'download.faq.a10':           'Tu biblioteca sigue funcionando localmente — la sincronización es solo una opción, no un requisito. Sin iCloud, los dispositivos simplemente no se sincronizan; cada uno mantiene su propio estado, y puedes usar ContinuousReader completamente offline. Activar y desactivar la sincronización y — en Mac — apuntar la biblioteca a cualquier carpeta, mantener bibliotecas locales separadas son funciones integradas, cada una tras un paso guiado que muestra qué se va a mover antes de moverlo. La carpeta de la biblioteca es autónoma, así que copiarla a cualquier sitio es una copia de seguridad completa.',
     'download.faq.q11':           '¿Qué hay de la <em>privacidad</em>?',
-    'download.faq.a11':           'Sin analíticas, sin telemetría, sin rastreo. La traducción corre en el dispositivo a través del framework de Apple. El único tráfico de red mientras lees es la sincronización opcional de tu posición y tus marcadores entre tus propios dispositivos — ver la <a href="privacy.html">Política de privacidad</a> para el desglose completo. <em>Tus datos son tuyos.</em>',
+    'download.faq.a11':           'Sin anuncios y sin rastreo. Un resumen anónimo de ajustes se envía solo con tu consentimiento, y puedes ver exactamente qué se envía. La traducción corre en el dispositivo a través del framework de Apple. El único tráfico de red mientras lees es la sincronización opcional de tu posición y tus marcadores entre tus propios dispositivos — ver la <a href="privacy.html">Política de privacidad</a> para el desglose completo. <em>Tus datos son tuyos.</em>',
     'download.faq.q13': '¿Hay una versión para <em>Android, Linux o Windows</em>?',
     'download.faq.a13.p1': 'Sí, una más sencilla. <a href="nanoreader.html">NanoReader</a> es un programa para Windows, Linux y Mac: tres libros activos, marcas y notas, el diario y las estadísticas. Gratis. De momento es una beta. <a href="web-reader.html">WebReader</a> se abre en cualquier navegador, también en Android, sin instalar nada.',
     'download.faq.a13.p2': 'Los dos leen con el motor de la familia. La biblioteca, la estantería, la sincronización, la traducción y la lectura en voz alta se quedan en las apps para Apple.',
@@ -7985,16 +7997,16 @@ const translations = {
 
     // ---------- Privacy page ----------
     'meta.privacy.title':   'Politique de confidentialité — ContinuousReader',
-    'meta.privacy.desc':    'Politique de confidentialité de ContinuousReader. Pas d’analytique, pas de tracking, pas de télémétrie. Vos données vous appartiennent.',
+    'meta.privacy.desc':    'Politique de confidentialité de ContinuousReader. Ni publicité ni pistage ; un aperçu anonyme des réglages uniquement avec votre accord. Vos données vous appartiennent.',
     'meta.privacy.ogTitle': 'Politique de confidentialité — ContinuousReader',
-    'meta.privacy.ogDesc':  'Pas d’analytique, pas de tracking, pas de télémétrie. Vos données vous appartiennent.',
+    'meta.privacy.ogDesc':  'Ni publicité ni pistage ; un aperçu anonyme des réglages uniquement avec votre accord. Vos données vous appartiennent.',
 
     'privacy.header.eyebrow':  'Vos données, vos appareils',
     'privacy.header.title':    'Politique de <em>confidentialité</em>',
     'privacy.header.subtitle': 'Dernière mise à jour : décembre 2026',
 
     'privacy.short.h':         'La version courte',
-    'privacy.short.p':         'ContinuousReader, PlainReader et JustReader ne collectent, n’analysent et ne vendent aucune donnée personnelle. <strong>Pas d’analytique, pas de télémétrie, pas de pistage, pas de publicité.</strong> Vos données restent chez vous : sur vos appareils, dans votre propre compte iCloud si vous activez la synchronisation, et brièvement en transit entre vos appareils quand la synchronisation transmet une position fraîche ou un signet modifié.',
+    'privacy.short.p':         'ContinuousReader, PlainReader et JustReader ne collectent, n’analysent et ne vendent aucune donnée personnelle. <strong>Ni publicité ni pistage.</strong> Un aperçu anonyme des réglages n’est envoyé qu’avec votre accord, et vous voyez exactement ce qui est envoyé. Vos données restent chez vous : sur vos appareils, dans votre propre compte iCloud si vous activez la synchronisation, et brièvement en transit entre vos appareils quand la synchronisation transmet une position fraîche ou un signet modifié.',
 
     'privacy.local.h':         'Données stockées sur votre appareil',
     'privacy.local.p':         'Toutes les données de l’app sont stockées localement sur votre appareil :',
@@ -8011,11 +8023,14 @@ const translations = {
     'privacy.cloud.p2':        'Vous pouvez désactiver la synchronisation à tout moment ; votre bibliothèque continue de fonctionner localement sur chaque appareil.',
 
     'privacy.net.h':           'Accès au réseau',
-    'privacy.net.p1':          'JustReader n’utilise quasiment pas le réseau — seule l’importation par URL y accède. PlainReader ajoute la navigation OPDS, et rien d’autre. ContinuousReader utilise le réseau pour la synchronisation et la navigation de catalogues OPDS quand vous les activez. Précisément :',
+    'privacy.net.p1':          'JustReader n’utilise quasiment pas le réseau — seule l’importation par URL y accède. PlainReader ajoute la navigation OPDS. ContinuousReader utilise le réseau pour la synchronisation et la navigation de catalogues OPDS quand vous les activez. Avec votre accord, chaque app envoie aussi un aperçu anonyme des réglages une fois par version. Précisément :',
     'privacy.net.li1': '<strong>La synchronisation</strong> est activée (ContinuousReader uniquement) — les fichiers de livres avec leurs signets passent par Apple iCloud Drive, les métadonnées par Apple iCloud Key-Value Store, et les mises à jour en direct de votre position et de vos signets par un canal temps réel entre vos appareils, chiffré dès l’appareil (voir Synchronisation ci-dessus pour ce que chaque voie transporte)',
     'privacy.net.li2':         '<strong>Navigation dans les catalogues OPDS</strong> (ContinuousReader et PlainReader) — quand vous ouvrez un catalogue, l’app parle au serveur de ce catalogue et à personne d’autre',
     'privacy.net.li3':         '<strong>Importation par URL</strong> (les trois apps) — quand vous glissez une URL dans la boîte de dialogue d’importation pour télécharger un fichier de livre',
+    'privacy.net.li4':         '<strong>Aperçu anonyme des réglages</strong> (les trois apps, uniquement avec votre accord) — une courte liste par version de l’app ; détails ci-dessous',
     'privacy.net.p2': 'Pendant la lecture elle-même, le seul trafic est la synchronisation de votre position et de vos signets décrite ci-dessus. Une position ne transporte qu’un identifiant haché du livre, une ancre de paragraphe et un pourcentage de progression ; un signet transporte aussi le passage que vous avez marqué et votre note. La traduction utilise le framework Translation d’Apple sur l’appareil — <strong>pour la traduction, rien ne quitte votre appareil</strong>.',
+    'privacy.census.h':         'Aperçu anonyme des réglages (avec votre accord)',
+    'privacy.census.p':         'Les apps posent la question une seule fois ; l’interrupteur se trouve dans les réglages de chacune. Si vous avez accepté, une fois par version l’app envoie une courte liste anonyme : l’apparence et le thème de lecture, les fonctions que vous utilisez et à peu près à quelle fréquence, le nombre approximatif de vos livres et leurs formats, ainsi que la version du système. Aucun titre de livre, aucun nom, rien qui mène à vous. La liste complète se voit dans l’app : « Quoi exactement ? » à côté de l’interrupteur. Un serveur reçoit la liste et ne conserve que ce qui a été envoyé, sans pistage. Sans votre accord, rien n’est envoyé.',
 
     'privacy.third.h':         'Services tiers',
     'privacy.third.p': 'Les apps n’intègrent aucun service tiers d’analytique, de rapport de crash, de publicité ou de tracking. Les dépendances externes sont les frameworks d’Apple (iCloud, Translation), et — uniquement quand vous activez la synchronisation — Ably (un relais temps réel pour votre position de lecture et vos signets, qui ne les voit que chiffrés) et un Cloudflare Worker (qui émet des tokens de courte durée permettant à vos appareils de se connecter à ce relais). Tous deux ne connaissent votre compte que par un identifiant aléatoire que nous gardons dans votre iCloud Keychain — jamais votre nom, email ou quoi que ce soit lié à votre identité réelle. Le message d’un signet porte le nom du dossier du livre et le passage que vous avez marqué, chiffrés sur votre appareil ; aucun des deux services ne conserve les messages qui transitent.',
@@ -8026,7 +8041,7 @@ const translations = {
     'privacy.kids.p':          'Les apps ne collectent d’informations personnelles auprès de personne, y compris les enfants de moins de 13 ans.',
 
     'privacy.changes.h':       'Modifications de cette politique',
-    'privacy.changes.p':       'Si cette politique change, la version mise à jour sera publiée ici avec une nouvelle date de « Dernière mise à jour ». Les apps elles-mêmes ne collectent pas de données, donc les changements ne refléteraient que de nouvelles fonctionnalités (comme des services cloud optionnels).',
+    'privacy.changes.p':       'Si cette politique change, la version mise à jour sera publiée ici avec une nouvelle date de « Dernière mise à jour ». Les apps ne collectent aucune donnée personnelle, donc les changements ne refléteraient que de nouvelles fonctionnalités (comme des services cloud optionnels).',
 
     'privacy.contact.h':       'Contact',
     'privacy.contact.p':       'Questions sur la confidentialité : <a href="mailto:hello@continuousreader.app">hello@continuousreader.app</a>',
@@ -8062,7 +8077,7 @@ const translations = {
     'download.included.li1':      '<strong>Achat universel</strong> — achetez sur n’importe quelle plateforme, utilisez sur les trois (Mac, iPad, iPhone), sur autant de vos appareils que vous voulez.',
     'download.included.li2':      '<strong>Un paiement, puis plus rien</strong> : pas d’abonnement, pas de relances. L’app a un seul achat intégré, celui qui lève la limite de 25 livres.',
     'download.included.li3':      '<strong>Mises à jour gratuites pendant toute la version majeure en cours</strong> — corrections, nouveaux thèmes, nouvelles fonctions.',
-    'download.included.li4': '<strong>Pas de publicité, pas de télémétrie, pas d’analytique</strong> — et rien n’est vendu à qui que ce soit. Rien de votre lecture ne quitte l’appareil ; avec la synchronisation, les données ne circulent qu’entre vos propres appareils : via votre iCloud et un relais qui ne les voit que chiffrées.',
+    'download.included.li4': '<strong>Ni publicité ni pistage</strong> — et rien n’est vendu à qui que ce soit. Un aperçu anonyme des réglages n’est envoyé qu’avec votre accord. Rien de votre lecture ne quitte l’appareil ; avec la synchronisation, les données ne circulent qu’entre vos propres appareils : via votre iCloud et un relais qui ne les voit que chiffrées.',
     'download.included.li6':  '<strong>Synchronisation iCloud</strong> <em>(ContinuousReader)</em> — positions, signets, notes et métadonnées de la bibliothèque suivent chaque appareil de votre identifiant Apple ; les fichiers passent par iCloud Drive. Ni « l’étagère » ni « la table de nuit » ne se synchronisent — voir la <a href="#faq">FAQ</a> pour l’espace nécessaire.',
     'download.included.note':     'Quand une version majeure nécessitera une mise à niveau payante (<em>pas prévu avant longtemps</em>), <strong>vous serez prévenu bien à l’avance</strong> et ce sera optionnel — votre version actuelle continuera de fonctionner.',
 
@@ -8211,7 +8226,7 @@ const translations = {
     'download.faq.q10':           'Que se passe-t-il si j’<em>arrête d’utiliser iCloud</em> ?',
     'download.faq.a10':           'Votre bibliothèque continue de fonctionner localement — la synchronisation n’est qu’une option, pas une obligation. Sans iCloud, les appareils ne se synchronisent simplement pas ; chacun conserve son propre état, et vous pouvez utiliser ContinuousReader entièrement hors ligne. Activer et désactiver la synchronisation, et — sur Mac — pointer la bibliothèque vers n’importe quel dossier, garder des bibliothèques locales distinctes, sont intégrés, chacun derrière une étape guidée qui montre ce qui sera déplacé avant tout déplacement. Le dossier de la bibliothèque est autonome, donc le copier où que ce soit constitue une sauvegarde complète.',
     'download.faq.q11':           'Qu’en est-il de la <em>confidentialité</em> ?',
-    'download.faq.a11':           'Pas d’analytique, pas de télémétrie, pas de tracking. La traduction tourne sur l’appareil via le framework d’Apple. Le seul trafic réseau pendant la lecture est la synchronisation optionnelle de votre position et de vos signets entre vos propres appareils — voir la <a href="privacy.html">Politique de confidentialité</a> pour le détail complet. <em>Vos données vous appartiennent.</em>',
+    'download.faq.a11':           'Ni publicité ni pistage. Un aperçu anonyme des réglages n’est envoyé qu’avec votre accord, et vous voyez exactement ce qui est envoyé. La traduction tourne sur l’appareil via le framework d’Apple. Le seul trafic réseau pendant la lecture est la synchronisation optionnelle de votre position et de vos signets entre vos propres appareils — voir la <a href="privacy.html">Politique de confidentialité</a> pour le détail complet. <em>Vos données vous appartiennent.</em>',
     'download.faq.q13': 'Existe-t-il une version pour <em>Android, Linux ou Windows</em> ?',
     'download.faq.a13.p1': 'Oui, plus simple. <a href="nanoreader.html">NanoReader</a> est un programme pour Windows, Linux et Mac : trois livres actifs, marques et notes, le journal et les statistiques. Gratuit. Pour l’instant, c’est une bêta. <a href="web-reader.html">WebReader</a> s’ouvre dans n’importe quel navigateur, y compris sur Android, sans rien installer.',
     'download.faq.a13.p2': 'Les deux lisent avec le moteur de la famille. La bibliothèque, l’étagère, la synchronisation, la traduction et la lecture à voix haute restent dans les apps pour Apple.',
@@ -9749,16 +9764,16 @@ const translations = {
 
     // ---------- Privacy page ----------
     'meta.privacy.title':   'Datenschutz — ContinuousReader',
-    'meta.privacy.desc':    'Datenschutzerklärung von ContinuousReader. Keine Analyse, kein Tracking, keine Telemetrie. Deine Daten gehören dir.',
+    'meta.privacy.desc':    'Datenschutzerklärung von ContinuousReader. Keine Werbung, kein Tracking; eine anonyme Einstellungsübersicht nur mit deiner Zustimmung. Deine Daten gehören dir.',
     'meta.privacy.ogTitle': 'Datenschutz — ContinuousReader',
-    'meta.privacy.ogDesc':  'Keine Analyse, kein Tracking, keine Telemetrie. Deine Daten gehören dir.',
+    'meta.privacy.ogDesc':  'Keine Werbung, kein Tracking; eine anonyme Einstellungsübersicht nur mit deiner Zustimmung. Deine Daten gehören dir.',
 
     'privacy.header.eyebrow':  'Deine Daten, deine Geräte',
     'privacy.header.title':    '<em>Datenschutz</em>erklärung',
     'privacy.header.subtitle': 'Stand: Dezember 2026',
 
     'privacy.short.h':         'Die Kurzfassung',
-    'privacy.short.p':         'ContinuousReader, PlainReader und JustReader sammeln, analysieren und verkaufen keine personenbezogenen Daten. <strong>Keine Analytik, keine Telemetrie, kein Tracking, keine Werbung.</strong> Deine Daten bleiben bei dir — auf deinen Geräten, in deinem eigenen iCloud-Account, wenn du die Synchronisierung einschaltest, und kurz unterwegs zwischen deinen Geräten, wenn die Synchronisierung eine frische Position oder ein geändertes Lesezeichen weiterreicht.',
+    'privacy.short.p':         'ContinuousReader, PlainReader und JustReader sammeln, analysieren und verkaufen keine personenbezogenen Daten. <strong>Keine Werbung, kein Tracking.</strong> Eine anonyme Einstellungsübersicht wird nur mit deiner Zustimmung gesendet, und du siehst genau, was gesendet wird. Deine Daten bleiben bei dir — auf deinen Geräten, in deinem eigenen iCloud-Account, wenn du die Synchronisierung einschaltest, und kurz unterwegs zwischen deinen Geräten, wenn die Synchronisierung eine frische Position oder ein geändertes Lesezeichen weiterreicht.',
 
     'privacy.local.h':         'Daten auf deinem Gerät',
     'privacy.local.p':         'Alle App-Daten werden lokal auf deinem Gerät gespeichert:',
@@ -9775,11 +9790,14 @@ const translations = {
     'privacy.cloud.p2':        'Du kannst Sync jederzeit deaktivieren; deine Bibliothek funktioniert weiterhin lokal auf jedem Gerät.',
 
     'privacy.net.h':           'Netzwerkzugriff',
-    'privacy.net.p1':          'JustReader nutzt praktisch kein Netzwerk — nur der URL-Import greift darauf zu. PlainReader ergänzt das Stöbern in OPDS, sonst nichts. ContinuousReader nutzt das Netzwerk außerdem für Sync und OPDS-Browsing, wenn du diese aktivierst. Konkret:',
+    'privacy.net.p1':          'JustReader nutzt praktisch kein Netzwerk — nur der URL-Import greift darauf zu. PlainReader ergänzt das Stöbern in OPDS. ContinuousReader nutzt das Netzwerk außerdem für Sync und OPDS-Browsing, wenn du diese aktivierst. Mit deiner Zustimmung sendet jede App außerdem einmal pro Version eine anonyme Einstellungsübersicht. Konkret:',
     'privacy.net.li1': '<strong>Sync</strong> ist aktiviert (nur ContinuousReader) — Buchdateien mit ihren Lesezeichen laufen über Apple iCloud Drive, Metadaten über Apple iCloud Key-Value Store, und Live-Updates deiner Position und deiner Lesezeichen über einen Echtzeitkanal zwischen deinen Geräten, schon auf dem Gerät verschlüsselt (siehe „Synchronisation“ oben für die Details jedes Weges)',
     'privacy.net.li2':         '<strong>OPDS-Kataloge durchsuchen</strong> (ContinuousReader und PlainReader) — wenn du einen Katalog öffnest, spricht die App mit dessen Server und mit sonst niemandem',
     'privacy.net.li3':         '<strong>URL-Import</strong> (alle drei Apps) — wenn du eine URL in den Import-Dialog ziehst, um eine Buchdatei herunterzuladen',
+    'privacy.net.li4':         '<strong>Anonyme Einstellungsübersicht</strong> (alle drei Apps, nur mit deiner Zustimmung) — eine kurze Liste pro App-Version; Näheres unten',
     'privacy.net.p2': 'Während des eigentlichen Lesens ist der einzige Netzwerkverkehr die oben beschriebene Synchronisierung deiner Position und deiner Lesezeichen. Eine Position überträgt nur eine gehashte Buchkennung, einen Absatz-Anker und einen Fortschritts-Prozentwert; ein Lesezeichen überträgt zusätzlich die markierte Passage und deine Notiz. Die Übersetzung läuft on-device über das Translation-Framework von Apple — <strong>für die Übersetzung verlässt nichts dein Gerät</strong>.',
+    'privacy.census.h':         'Anonyme Einstellungsübersicht (mit deiner Zustimmung)',
+    'privacy.census.p':         'Die Apps fragen einmal; der Schalter steht in den Einstellungen jeder App. Wenn du zugestimmt hast, sendet die App einmal pro Version eine kurze anonyme Liste: Aussehen und Lesethema, welche Funktionen du nutzt und ungefähr wie oft, ungefähr wie viele Bücher du hast und in welchen Formaten, sowie die Systemversion. Keine Buchtitel, keine Namen, nichts, das auf dich verweist. Die ganze Liste ist in der App zu sehen: „Was genau?“ neben dem Schalter. Ein Server nimmt die Liste entgegen und speichert nur das Gesendete, ohne Tracking. Ohne deine Zustimmung wird nichts gesendet.',
 
     'privacy.third.h':         'Drittanbieter-Dienste',
     'privacy.third.p': 'Die Apps integrieren keine Drittanbieter-Dienste für Analyse, Crash-Reports, Werbung oder Tracking. Die externen Abhängigkeiten sind Apples eigene Frameworks (iCloud, Translation) und — nur wenn du Sync aktivierst — Ably (ein Echtzeit-Relay für deine Leseposition und deine Lesezeichen, das sie nur verschlüsselt sieht) und ein Cloudflare Worker (der kurzlebige Tokens erstellt, mit denen sich deine Geräte mit diesem Relay verbinden können). Beide kennen dein Konto nur als zufällige Kennung, die wir in deinem iCloud-Schlüsselbund ablegen — niemals deinen Namen, deine E-Mail oder etwas, das mit deiner echten Identität verknüpft ist. Die Nachricht eines Lesezeichens trägt den Namen des Buchordners und die markierte Passage, auf deinem Gerät verschlüsselt; keiner der beiden Dienste speichert die Nachrichten, die durchlaufen.',
@@ -9790,7 +9808,7 @@ const translations = {
     'privacy.kids.p':          'Die Apps erheben von niemandem personenbezogene Daten — auch nicht von Kindern unter 13 Jahren.',
 
     'privacy.changes.h':       'Änderungen an dieser Richtlinie',
-    'privacy.changes.p':       'Wenn sich diese Richtlinie ändert, wird die aktualisierte Version hier mit einem neuen „Stand:“-Datum veröffentlicht. Die Apps selbst sammeln keine Daten, daher würden Änderungen nur neue Funktionen widerspiegeln (z. B. optionale Cloud-Dienste).',
+    'privacy.changes.p':       'Wenn sich diese Richtlinie ändert, wird die aktualisierte Version hier mit einem neuen „Stand:“-Datum veröffentlicht. Die Apps sammeln keine personenbezogenen Daten, daher würden Änderungen nur neue Funktionen widerspiegeln (z. B. optionale Cloud-Dienste).',
 
     'privacy.contact.h':       'Kontakt',
     'privacy.contact.p':       'Fragen zum Datenschutz: <a href="mailto:hello@continuousreader.app">hello@continuousreader.app</a>',
@@ -9826,7 +9844,7 @@ const translations = {
     'download.included.li1':      '<strong>Universalkauf</strong> — auf einer Plattform kaufen, auf allen dreien nutzen (Mac, iPad, iPhone), auf beliebig vielen eigenen Geräten.',
     'download.included.li2':      '<strong>Eine Zahlung, dann nichts mehr</strong> — kein Abo, keine Verkaufshinweise. Die App hat einen einzigen In-App-Kauf, und der hebt das Limit von 25 Büchern auf.',
     'download.included.li3':      '<strong>Kostenlose Updates für die gesamte aktuelle Hauptversion</strong> — Fehlerbehebungen, neue Themen, neue Funktionen.',
-    'download.included.li4': '<strong>Keine Werbung, keine Telemetrie, keine Analytik</strong> — und nichts wird an irgendwen verkauft. Nichts über dein Lesen verlässt das Gerät; mit Synchronisierung wandern die Daten nur zwischen deinen eigenen Geräten: über deine iCloud und ein Relay, das sie nur verschlüsselt sieht.',
+    'download.included.li4': '<strong>Keine Werbung, kein Tracking</strong> — und nichts wird an irgendwen verkauft. Eine anonyme Einstellungsübersicht wird nur mit deiner Zustimmung gesendet. Nichts über dein Lesen verlässt das Gerät; mit Synchronisierung wandern die Daten nur zwischen deinen eigenen Geräten: über deine iCloud und ein Relay, das sie nur verschlüsselt sieht.',
     'download.included.li6':  '<strong>iCloud-Synchronisierung</strong> <em>(ContinuousReader)</em> — Positionen, Lesezeichen, Notizen und Bibliotheks-Metadaten folgen jedem Gerät deiner Apple-ID; Buchdateien laufen über iCloud Drive. Weder „Regal“ noch „Nachttisch“ synchronisieren — wie viel Speicher es braucht, steht in den <a href="#faq">FAQ</a>.',
     'download.included.note':     'Wenn eine Hauptversion ein kostenpflichtiges Upgrade erfordert (<em>auf lange Sicht nicht geplant</em>), <strong>wirst du es rechtzeitig erfahren</strong>, und es wird optional sein — deine aktuelle Version funktioniert weiter.',
 
@@ -9975,7 +9993,7 @@ const translations = {
     'download.faq.q10':           'Was passiert, wenn ich <em>iCloud nicht mehr nutze</em>?',
     'download.faq.a10':           'Deine Bibliothek funktioniert weiter lokal — Sync ist nur eine Option, keine Voraussetzung. Ohne iCloud synchronisieren sich die Geräte einfach nicht; jedes behält seinen eigenen Zustand, und du kannst ContinuousReader komplett offline nutzen. Sync an- und auszuschalten und — auf dem Mac — die Bibliothek auf einen beliebigen Ordner zu verweisen, oder getrennte lokale Bibliotheken zu führen, ist eingebaut, jeweils hinter einem geführten Schritt, der zeigt, was verschoben wird, bevor es verschoben wird. Der Bibliotheksordner ist eigenständig, daher ist eine Kopie davon an einem beliebigen Ort eine vollständige Sicherung.',
     'download.faq.q11':           'Was ist mit der <em>Privatsphäre</em>?',
-    'download.faq.a11':           'Keine Analyse, keine Telemetrie, kein Tracking. Übersetzung läuft on-device über das Framework von Apple. Der einzige Netzwerkverkehr während des Lesens ist die optionale Synchronisierung deiner Position und deiner Lesezeichen zwischen deinen eigenen Geräten — siehe die <a href="privacy.html">Datenschutzerklärung</a> für die vollständige Aufschlüsselung. <em>Deine Daten gehören dir.</em>',
+    'download.faq.a11':           'Keine Werbung, kein Tracking. Eine anonyme Einstellungsübersicht wird nur mit deiner Zustimmung gesendet, und du siehst genau, was gesendet wird. Übersetzung läuft on-device über das Framework von Apple. Der einzige Netzwerkverkehr während des Lesens ist die optionale Synchronisierung deiner Position und deiner Lesezeichen zwischen deinen eigenen Geräten — siehe die <a href="privacy.html">Datenschutzerklärung</a> für die vollständige Aufschlüsselung. <em>Deine Daten gehören dir.</em>',
     'download.faq.q13': 'Gibt es eine Version für <em>Android, Linux oder Windows</em>?',
     'download.faq.a13.p1': 'Ja, eine einfachere. <a href="nanoreader.html">NanoReader</a> ist ein Programm für Windows, Linux und Mac: drei aktive Bücher, Markierungen und Notizen, das Journal und die Statistik. Kostenlos. Derzeit eine Beta. <a href="web-reader.html">WebReader</a> öffnet sich in jedem Browser, auch unter Android, ohne Installation.',
     'download.faq.a13.p2': 'Beide lesen mit dem Kern der Familie. Bibliothek, Regal, Synchronisation, Übersetzung und Vorlesen bleiben in den Apps für Apple.',
@@ -10878,8 +10896,8 @@ const translations = {
     'meta.platforms.ogDesc': '一款应用，用于 Mac、iPad 和 iPhone，并针对每种设备做了适配。',
     'meta.platforms.ogTitle': '平台 — ContinuousReader',
     'meta.platforms.title': '平台 — ContinuousReader',
-    'meta.privacy.desc': 'ContinuousReader 隐私政策。无分析、无跟踪、无遥测。你的数据只属于你。',
-    'meta.privacy.ogDesc': '无分析、无跟踪、无遥测。你的数据只属于你。',
+    'meta.privacy.desc': 'ContinuousReader 隐私政策。无广告、无跟踪；匿名设置统计仅在你同意后发送。你的数据只属于你。',
+    'meta.privacy.ogDesc': '无广告、无跟踪；匿名设置统计仅在你同意后发送。你的数据只属于你。',
     'meta.privacy.ogTitle': '隐私政策 — ContinuousReader',
     'meta.privacy.title': '隐私政策 — ContinuousReader',
     'meta.sub.cr.desc': '适用于 Mac、iPad 和 iPhone 的 ContinuousReader：容纳上千本书的书库，阅读位置在你的各台设备之间共享。25 本书以内免费。',
@@ -10930,7 +10948,7 @@ const translations = {
     'nav.features': '功能',
     'nav.platforms': '平台',
     'privacy.changes.h': '本政策的变更',
-    'privacy.changes.p': '如果本政策有变更，更新后的版本会发布在这里，并标注新的“最后更新”日期。应用本身不收集数据，因此变更只会反映新功能（例如可选的云服务）。',
+    'privacy.changes.p': '如果本政策有变更，更新后的版本会发布在这里，并标注新的“最后更新”日期。应用不收集个人数据，因此变更只会反映新功能（例如可选的云服务）。',
     'privacy.cloud.h': '同步（可选，仅限 ContinuousReader）',
     'privacy.cloud.li1': '<strong>你自己的设备</strong>，本地存储——同样的内容保存在每一台安装了该应用的设备上。关闭同步时，情况也正是如此。',
     'privacy.cloud.li2': '<strong>你的 iCloud 账户</strong>，归属于你的 Apple ID。由 Apple 托管，开发者无法访问。具体来说：图书文件（转换后的 HTML、封面图片、每本书的元数据和书签）、资料库的结构（文件夹、OPDS 书目、标签），以及翻译记录（如果你选择开启记录）存入 iCloud Drive；图书元数据的副本（含你的笔记）、你的设备列表以及最近阅读位置的备份存入 iCloud Key-Value Store。',
@@ -10956,10 +10974,13 @@ const translations = {
     'privacy.net.li1': '<strong>同步</strong>已开启（仅限 ContinuousReader）——图书文件及其书签经由 Apple iCloud Drive，元数据经由 Apple iCloud Key-Value Store，阅读位置和书签的实时更新则经由你的设备之间的实时通道，消息在设备上就已加密（每条路径传输哪些内容，见上文“同步”）',
     'privacy.net.li2': '<strong>浏览 OPDS 书目</strong>（ContinuousReader 和 PlainReader）——打开书目时，应用只与该书目的服务器通信，不与其他任何一方通信',
     'privacy.net.li3': '<strong>通过 URL 导入</strong>（全部三款应用）——当你把 URL 拖入导入对话框来下载图书文件时',
-    'privacy.net.p1': 'JustReader 基本不使用网络——只有通过 URL 导入时才会联网。PlainReader 多了 OPDS 浏览，除此之外别无其他。ContinuousReader 在开启同步和 OPDS 浏览时，会为这两项功能使用网络。具体如下：',
+    'privacy.net.li4': '<strong>匿名设置统计</strong>（全部三款应用，仅在你同意后）——每个应用版本一份简短清单；详见下文',
+    'privacy.net.p1': 'JustReader 基本不使用网络——只有通过 URL 导入时才会联网。PlainReader 多了 OPDS 浏览。ContinuousReader 在开启同步和 OPDS 浏览时，会为这两项功能使用网络。在你同意的情况下，每款应用还会在每个版本发送一次匿名设置统计。具体如下：',
     'privacy.net.p2': '阅读过程中，唯一的网络流量就是上文所述的阅读位置和书签同步。位置只包含经过哈希处理的图书 ID、段落锚点和进度百分比；书签还会包含你标记的文字和你写的笔记。翻译通过 Apple 的 Translation 框架在设备端完成——<strong>翻译时，任何内容都不会离开你的设备</strong>。',
+    'privacy.census.h':         '匿名设置统计（需你同意）',
+    'privacy.census.p':         '应用只询问一次；开关在每个应用的设置里。如果你同意，应用在每个版本发送一次简短的匿名清单：外观和阅读主题、你使用哪些功能以及大致的使用频率、大致的书籍数量和格式，以及系统版本。不含书名、不含姓名，没有任何能指向你的信息。完整清单可在应用内查看：开关旁的“具体是什么？”。清单由服务器接收，只保存发送的内容，不做跟踪。未经你同意，不会发送任何内容。',
     'privacy.short.h': '简要说明',
-    'privacy.short.p': 'ContinuousReader、PlainReader 和 JustReader 不收集、不分析、也不出售任何个人数据。<strong>无分析、无遥测、无跟踪、无广告。</strong>你的数据始终留在你身边——在你自己的设备上；如果你开启同步，也在你自己的 iCloud 账户中；当同步把最新的阅读位置或改动过的书签从一台设备传到另一台时，还会短暂处于你的设备之间的传输途中。除此之外，别无其他，也别无他处。',
+    'privacy.short.p': 'ContinuousReader、PlainReader 和 JustReader 不收集、不分析、也不出售任何个人数据。<strong>无广告、无跟踪。</strong>匿名设置统计仅在你同意后发送，而且你可以看到发送的具体内容。你的数据始终留在你身边——在你自己的设备上；如果你开启同步，也在你自己的 iCloud 账户中；当同步把最新的阅读位置或改动过的书签从一台设备传到另一台时，还会短暂处于你的设备之间的传输途中。',
     'privacy.third.h': '第三方服务',
     'privacy.third.p': '这些应用没有集成任何第三方分析、崩溃报告、广告或跟踪服务。外部依赖是 Apple 自己的框架（iCloud、Translation），以及——仅在你开启同步时——Ably（转发你的阅读位置和书签的实时中转服务，它只能看到加密后的内容）和一个 Cloudflare Worker（签发短期令牌，让你的设备能够连接到该中转服务）。两者都只通过一个随机标识符识别你的账户，这个标识符由我们保存在你的 iCloud 钥匙串中——绝不会是你的姓名、电子邮件，或任何与你真实身份相关的信息。书签消息带有图书文件夹的名称和你标记的文字，在你的设备上就已加密；这两项服务都不保存经过的消息。',
     'privacy.web.h': '本网站和 WebReader',
@@ -11315,7 +11336,7 @@ const translations = {
     'download.faq.a1.p1': '不是。它是一款独立的应用：免费，在自己的定位内功能完整，没有时间限制，也没有用来吊胃口的功能。它管好三本在读的书，而且管得很好。',
     'download.faq.a1.p2': '如果你同时读好几本书，PlainReader（25 本书以内免费，之后 $6.99）能给每本书一个自己的位置，还有 OPDS 书目和可搜索的历史记录。如果你需要书库——文件夹、全书库搜索、iCloud 同步——那就是 ContinuousReader。除此之外，JustReader 你可以一直免费用下去。',
     'download.faq.a10': '你的资料库会继续在本地工作——同步只是一种选项，并非必需。不用 iCloud，设备之间就不同步；每台设备保持各自的状态，ContinuousReader 完全可以离线使用。开关同步，在 Mac 上为资料库选择任意文件夹、使用彼此独立的本地资料库，这些都是内置功能，每一项都有分步向导，在动手之前先告诉你什么会移到哪里。资料库文件夹自成一体，把它复制到任何地方，就是一份完整的备份。',
-    'download.faq.a11': '没有分析，没有遥测，没有跟踪。翻译通过 Apple 的框架在设备端完成。阅读时唯一的网络流量，是在你自己的设备之间可选地同步阅读位置和书签——完整说明见<a href="privacy.html">隐私政策</a>。<em>你的数据只属于你。</em>',
+    'download.faq.a11': '没有广告，没有跟踪。匿名设置统计仅在你同意后发送，而且你可以看到发送的具体内容。翻译通过 Apple 的框架在设备端完成。阅读时唯一的网络流量，是在你自己的设备之间可选地同步阅读位置和书签——完整说明见<a href="privacy.html">隐私政策</a>。<em>你的数据只属于你。</em>',
     'download.faq.a12': '电子邮件：<a href="mailto:hello@continuousreader.app">hello@continuousreader.app</a>。',
     'download.faq.a13.p1': '有，简单一些。<a href="nanoreader.html">NanoReader</a> 是一款免费程序，适用于 Windows、Linux 和 Mac，可同时读三本书，目前是测试版。<a href="web-reader.html">WebReader</a> 在任何浏览器中都能打开，包括 Android 上的浏览器，无需安装。',
     'download.faq.a13.p2': '两者都用家族的阅读引擎。书库、书架、同步、翻译和朗读，仍只在 Apple 设备上的应用中提供。',
@@ -11369,7 +11390,7 @@ const translations = {
     'download.included.li1': '<strong>通用购买</strong>——在任一平台购买，即可在三个平台（Mac、iPad、iPhone）上使用，你有多少台设备都能装。',
     'download.included.li2': '<strong>付一次，就到此为止</strong>——没有订阅，也不会再向你推销。应用里只有一项购买，用来解除 25 本书的限制。',
     'download.included.li3': '<strong>当前大版本有效期内免费更新</strong>——错误修复、新主题、新功能。',
-    'download.included.li4': '<strong>无广告、无遥测、无分析</strong>——也不向任何人出售任何东西。关于你阅读的任何信息都不会离开你的设备；开启同步后，数据只在你自己的设备之间传递：经由你的 iCloud 和一条中转通道，它只能看到加密后的内容。',
+    'download.included.li4': '<strong>无广告、无跟踪</strong>——也不向任何人出售任何东西。匿名设置统计仅在你同意后发送。关于你阅读的任何信息都不会离开你的设备；开启同步后，数据只在你自己的设备之间传递：经由你的 iCloud 和一条中转通道，它只能看到加密后的内容。',
     'download.included.li6': '<strong>iCloud 同步</strong><em>（ContinuousReader）</em>——阅读位置、书签、笔记和资料库元数据会同步到你 Apple 账户下的每台设备；图书文件经 iCloud 云盘同步。“书架”和“床头柜”都不同步。需要多少存储空间，请见<a href="#faq">常见问题</a>。',
     'download.included.note': '如果将来某个大版本需要付费升级（<em>很长时间内都没有这个计划</em>），<strong>你会提前很久知道</strong>，而且升级是自愿的——你当前的版本会继续可用。',
     'download.included.title': '都<em>包含</em>什么。',
