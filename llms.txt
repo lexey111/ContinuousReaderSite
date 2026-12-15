@@ -24,7 +24,7 @@ The three Apple apps share the ReaderCore engine (local Swift Package), so the r
 ### Reading engine
 - WKWebView-based renderer with PositionTracker.js for precise position tracking
 - Three navigation modes: continuous scroll, single page, two-page spread (Mac, iPad in landscape)
-- 9 system fonts (serif, sans, monospace), full typography control
+- 9 built-in fonts (serif, sans, monospace), plus fonts of the reader’s own: a .ttf, .otf or .woff2 file, or any system font. Full typography control
 - Day & Night mode (automatic theme switching based on system appearance)
 - Reading position survives font changes, window resizes, device switches, mode switches
 
@@ -60,7 +60,7 @@ The three Apple apps share the ReaderCore engine (local Swift Package), so the r
 - Sync panel reachable by tapping the cloud status badge — shows transport state, library stats (books / downloaded / size with on-demand exact disk scan), and Apple-Settings-style list of connected devices with last-activity timestamps. Foreground-only heartbeat (no fake "online" from a backgrounded Mac or locked iPhone). Forget a peer device via context menu (Mac) or swipe (iPhone).
 
 ### Platform adaptations
-- **Mac**: keyboard shortcuts (F1-F12), panels that dock to any edge, float or pin, island design, drag-and-drop, two-page spread
+- **Mac**: everything reachable from the keyboard (Tab and the arrows through every window and dialog, plus F1-F12), panels that dock to any edge, float or pin, island design, drag-and-drop, two-page spread
 - **iPad**: swipe gestures, native sheets, external keyboard support
 - **iPhone**: one-hand-friendly, bottom tap zones, compact layouts, notch/Dynamic Island-aware fullscreen
 
@@ -70,14 +70,15 @@ The three Apple apps share the ReaderCore engine (local Swift Package), so the r
 - **Minimum OS**: iOS 17.0, macOS 14.0
 - **Storage**: SwiftData (local), iCloud KV Store + iCloud Drive (sync)
 - **Book storage**: Clean HTML files on disk with readable slug-based folder names
-- **Shipped version**: 1.9.1 "Painted Lady" (December 2026; 1.9 came in November 2026) for ContinuousReader, JustReader and PlainReader — the number tracks the shared engine generation, not each app
-- **Release highlights** (what changed in 1.9.1 and 1.9, with pictures): https://continuousreader.app/whats-new.html
+- **Shipped version**: 1.10 "Skipper" (December 2026) for ContinuousReader, JustReader and PlainReader — the number tracks the shared engine generation, not each app
+- **Release highlights** (what changed in 1.10, with pictures): https://continuousreader.app/whats-new.html
+- **1.9 and 1.9.1 highlights**: https://continuousreader.app/whats-new-1-9.html
 - **1.8 highlights**: https://continuousreader.app/whats-new-1-8.html
 - **1.7 highlights**: https://continuousreader.app/whats-new-1-7.html
 - **1.6 highlights**: https://continuousreader.app/whats-new-1-6.html
 - **1.5 highlights**: https://continuousreader.app/whats-new-1-5.html
 - **Privacy**: The apps have no ads and no tracking; an anonymous settings snapshot (the look, which features are used, roughly how many books) is sent only with the reader’s consent, once per version. This website and WebReader count visits (Cloudflare Web Analytics, no cookies). Translation is on-device.
-- **Localization**: English + Russian, Ukrainian, Spanish, French, German (1000+ keys)
+- **Localization**: English, Russian, Ukrainian, Spanish, French, German, Simplified Chinese, Japanese
 - **Bundle IDs**: com.lexey111.ContinuousReader, com.lexey111.PlainReader, com.lexey111.JustReader
 
 ## Formats supported
