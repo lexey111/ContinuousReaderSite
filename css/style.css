@@ -3777,6 +3777,8 @@ code {
 @media (max-width: 720px) {
   .wn-title-row { gap: 16px; }
   .wn-title-row .release-butterfly { height: 72px; }
+  /* A long codename («Толстоголовка») stays in one piece beside the butterfly. */
+  .wn-title-row .page-title { font-size: min(7.4vw, 48px); }
   .wn-pair { grid-template-columns: 1fr; }
 }
 .page-subtitle a { color: var(--accent); text-decoration: none; border-bottom: 1px solid rgba(196, 93, 56, 0.35); }
@@ -4071,6 +4073,9 @@ html:not(.js) .cmp-pane[hidden] { display: block; margin-top: 40px; }
    sideways instead of wrapping under the sticky nav. */
 @media (max-width: 600px) {
   .room-standalone .room-pin.pin-cr { flex-direction: row-reverse; transform: translate(calc(-100% + 5.5px), -50%); }
+  /* The price goes under the name: beside it the shelf's label ran off the edge. */
+  .room-standalone .room-pin b { display: grid; gap: 1px; justify-items: start; border-radius: 10px; }
+  .room-standalone .room-pin b em { margin-left: 0; padding-left: 0; border-left: 0; }
   .fsub-inner { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; padding-top: 6px; padding-bottom: 6px; }
   .fsub-inner::-webkit-scrollbar { display: none; }
   .fsub-home, .fsub-item { flex: none; }
@@ -4081,10 +4086,19 @@ html:not(.js) .cmp-pane[hidden] { display: block; margin-top: 40px; }
   .theme-row .callout-dot { left: auto; right: -22px; }
   .theme-row .callout-dot::before { display: none; }
 }
-@media (max-width: 420px) {
-  /* «конфиденциальности» in one word: the title steps down a little on a
-     phone, and a word longer still breaks rather than running off. */
-  .page-title { font-size: clamp(34px, 9.5vw, 48px); overflow-wrap: anywhere; }
+@media (max-width: 480px) {
+  /* The longest words stand whole from 320 pt up («конфиденциальности»,
+     «Systemanforderungen», «продовжується», «Пестрокрыльница»); a word
+     longer still breaks rather than running off. */
+  .page-title { font-size: clamp(28px, 9vw, 48px); overflow-wrap: anywhere; }
+  .section-h2 { font-size: min(36px, 9.2vw); }
+  .hero-headline { font-size: min(56px, 13.4vw); }
+  .release-divider { gap: 12px; }
+  .release-divider h3 { font-size: clamp(18px, 5.4vw, 24px); }
+  .release-divider .release-butterfly { height: 64px; max-width: 72px; object-fit: contain; }
+}
+@media (min-width: 641px) and (max-width: 900px) {
+  .release-divider h3 { font-size: 29px; }
 }
 /* A long release name («Пестрокрыльница») breaks rather than running off
    a phone's edge. */
@@ -4175,6 +4189,14 @@ html:not(.js) .wiz-progress { display: none; }
    too long for the line breaks rather than running off. */
 .footer-col { min-width: 0; }
 @media (max-width: 380px) { .footer-inner { gap: 28px 20px; } }
+/* 320 pt (a small iPhone with Display Zoom): nothing past the edge. */
+@media (max-width: 350px) {
+  .footer-inner { grid-template-columns: 1fr; }
+  .cta-primary, .cta-outline { padding-left: 18px; padding-right: 18px; max-width: 100%; box-sizing: border-box; }
+  .room-frame, .cta-choices { max-width: 100%; }
+  .cta-choices .cta-app { min-width: 0; }
+  .cta-primary .price, .cta-outline .price { padding-left: 8px; margin-left: 0; }
+}
 :lang(zh) :is(h1, h2, h3, .h2, .page-title, .section-title, .hero-headline) { overflow-wrap: anywhere; }
 
 /* NanoReader's Mac block: JustReader is there too, and how they differ. */
