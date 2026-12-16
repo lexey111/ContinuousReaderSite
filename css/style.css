@@ -1093,7 +1093,7 @@ section { position: relative; z-index: 2; }
   font-family: var(--serif);
   font-size: 14px;
   color: var(--ink);
-  width: 96px;
+  width: 118px;
   flex-shrink: 0;
 }
 
@@ -4174,7 +4174,7 @@ html:not(.js) .wiz-progress { display: none; }
   --serif: "Source Serif 4", "Songti SC", "STSong", "Noto Serif CJK SC", "Noto Serif SC", "SimSun", serif;
   --sans:  "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
 }
-:lang(zh) em, :lang(zh) i:not(.cta-dot) { font-style: normal; }
+:lang(zh) body * { font-style: normal !important; }
 :lang(zh) .eyebrow, :lang(zh) .section-eyebrow, :lang(zh) .page-eyebrow,
 :lang(zh) .platform-list-label, :lang(zh) .wiz-yours,
 :lang(zh) .platform-list li strong, :lang(zh) .feature-list li strong { letter-spacing: 0.02em; }
@@ -4198,6 +4198,28 @@ html:not(.js) .wiz-progress { display: none; }
   .cta-primary .price, .cta-outline .price { padding-left: 8px; margin-left: 0; }
 }
 :lang(zh) :is(h1, h2, h3, .h2, .page-title, .section-title, .hero-headline) { overflow-wrap: anywhere; }
+
+/* ==========================================================
+   JAPANESE (1.10)
+   As Chinese above: the platforms' Japanese faces after the Latin one, no
+   italic, no wide spacing, no capitals (iPad in a line of kana is iPad). A headline breaks between its phrases (.ph,
+   js/i18n.js), inside one only where it is wider than the line.
+   ========================================================== */
+:root:lang(ja) {
+  --serif: "Source Serif 4", "Hiragino Mincho ProN", "Yu Mincho", "YuMincho", "Noto Serif CJK JP", "Noto Serif JP", "MS PMincho", serif;
+  --sans:  "Inter", -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "YuGothic", "Noto Sans CJK JP", "Noto Sans JP", "Meiryo", sans-serif;
+}
+:lang(ja) body * { font-style: normal !important; letter-spacing: normal !important; text-transform: none !important; }
+:lang(ja) body { line-height: 1.8; line-break: strict; }
+:lang(ja) .page-title, :lang(ja) .h2, :lang(ja) .section-title { line-height: 1.35; }
+:lang(ja) .page-title { font-size: clamp(32px, 4.2vw, 56px); }
+:lang(ja) .hero-headline { font-size: clamp(48px, 7vw, 92px); line-height: 1.2; }
+@media (max-width: 640px) { :lang(ja) .hero-headline { font-size: 12vw; } }
+:lang(ja) .h2 { font-size: clamp(30px, 4.2vw, 50px); }
+:lang(ja) :is(h1, h2, h3, .h2, .page-title, .section-title, .hero-headline) { overflow-wrap: anywhere; max-width: 100%; text-wrap: balance; }
+:lang(ja) .ph { display: inline-block; max-width: 100%; }
+/* Kana at the Latin captions' 11 px cannot be read. */
+:lang(ja) :is(.eyebrow, .hero-eyebrow, .section-eyebrow, .page-eyebrow, .about-eyebrow, .shared-eyebrow, .table-eyebrow, .purchase-eyebrow, .platform-list-label, .spec-list dt, .footer-col h5, .cmp-col h3) { font-size: 13px; }
 
 /* NanoReader's Mac block: JustReader is there too, and how they differ. */
 .path-alt {
@@ -4232,6 +4254,7 @@ html:not(.js) .wiz-progress { display: none; }
 .cmp-switch button:hover { color: var(--ink); }
 .cmp-switch button[aria-selected="true"] { background: var(--bg); color: var(--ink); box-shadow: 0 1px 3px rgba(0,0,0,0.12); }
 .cmp-switch .cta-dot { display: inline-block; }
+@media (max-width: 350px) { .cmp-switch button { padding: 8px 10px; font-size: 13px; gap: 6px; } }
 .cmp-section .cmp-app { display: none; }
 .cmp-section[data-shown="cr"] .cmp-app[data-app="cr"], .cmp-section[data-shown="pr"] .cmp-app[data-app="pr"] { display: block; }
 .cmp-card { padding: 28px 0 32px; border-top: 1px solid var(--rule); }
