@@ -38,6 +38,12 @@ The three Apple apps share the ReaderCore engine (local Swift Package), so the r
 - Adjustable rate, pitch, volume
 - Seamless handoff between reading and listening (same position)
 
+### AI apps, voice, system
+- AI apps on the same Mac (Claude, Claude Code, ChatGPT and Codex, Google Antigravity, Grok Build, any app that speaks MCP) can read the ContinuousReader library when the reader turns it on: find a book, read its text, highlights, notes and reading time, open it at a place. Read only, off by default, no server in between
+- Twelve commands by voice (turn the page, go to a chapter, bigger text, add a bookmark and others), recognised on the device (all three apps, iOS, iPadOS and macOS 26 or later)
+- Siri phrases and actions for Shortcuts, books in Spotlight, widgets with the current book and the reading time
+- How to set it up: https://continuousreader.app/integrations.html
+
 ### Library (ContinuousReader only; PlainReader has a categorised shelf instead)
 - Three view modes: list, cards (continuous size slider), table (native on Mac)
 - Nested virtual folders, several colours per book (7), tags and a rating, genres, Trash with soft delete
@@ -91,6 +97,7 @@ Footnote extraction from EPUB and FB2. Chapter extraction. Cover detection. Enco
 - Website: https://continuousreader.app
 - The family: the map, which one suits, side by side: https://continuousreader.app/family.html
 - A page per reader: https://continuousreader.app/justreader.html, https://continuousreader.app/plainreader.html, https://continuousreader.app/continuousreader.html, https://continuousreader.app/web-reader.html, https://continuousreader.app/nanoreader.html
+- AI apps, voice, Siri, Spotlight, with the steps: https://continuousreader.app/integrations.html
 - WebReader, in the browser: https://read.continuousreader.app
 - Contact: hello@continuousreader.app
 - Developer: Oleksii Koshkin

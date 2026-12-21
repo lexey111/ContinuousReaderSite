@@ -4271,3 +4271,58 @@ html:not(.js) .wiz-progress { display: none; }
 .cmp-title[data-for="pr"] { display: none; }
 html[data-cmp="pr"] .cmp-title[data-for="pr"] { display: block; }
 html[data-cmp="pr"] .cmp-title[data-for="cr"] { display: none; }
+
+/* ==========================================================
+   INTEGRATIONS (integrations.html): AI apps, voice, Spotlight
+   ========================================================== */
+.integ-toc { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 0; }
+.integ-toc a { font: 500 15px/1.4 var(--sans); color: var(--accent); text-decoration: none; border-bottom: 1px solid var(--accent-soft); }
+.integ-toc a:hover { border-bottom-color: var(--accent); }
+.integ { padding-top: 0; }
+.integ article { padding: 40px 0 44px; border-top: 1px solid var(--rule); scroll-margin-top: 80px; }
+.integ h2 { font-family: var(--serif); font-size: 32px; font-weight: 400; letter-spacing: -0.01em; color: var(--ink); margin: 0 0 18px; }
+.integ h3 { font-family: var(--serif); font-size: 21px; font-weight: 500; color: var(--ink); margin: 34px 0 12px; }
+.integ h4 { font: 600 14px/1.4 var(--sans); color: var(--ink); margin: 22px 0 8px; }
+.integ p, .integ li { font-family: var(--serif); font-size: 17px; line-height: 1.6; color: var(--ink-soft); }
+.integ p { margin: 0 0 14px; }
+.integ .dev { font: inherit; color: inherit; letter-spacing: inherit; }
+.integ strong { color: var(--ink); font-weight: 600; }
+.integ p a:not(.integ-button) { color: var(--accent); text-decoration: none; border-bottom: 1px solid var(--accent-soft); }
+.integ p a:not(.integ-button):hover { border-bottom-color: var(--accent); }
+.integ article > ul:not([class]) { margin: 0; padding-left: 20px; }
+.integ article > ul:not([class]) li { margin-bottom: 6px; }
+.integ .integ-note { font-family: var(--sans); font-size: 14px; line-height: 1.55; }
+.integ-asks { list-style: none; margin: 0 0 18px; padding: 0; display: grid; gap: 8px; }
+.integ-asks li, .integ-ask { margin: 0; padding: 10px 16px; border-left: 2px solid var(--accent-soft); background: var(--bg-deeper); border-radius: 0 8px 8px 0; color: var(--ink); }
+.integ-chips { list-style: none; margin: 0 0 18px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.integ-chips li { font: 500 15px/1 var(--sans); padding: 9px 14px; border: 1px solid var(--rule); border-radius: 999px; color: var(--ink); }
+.integ-apps { margin-top: 18px; border-top: 1px solid var(--rule); }
+.integ-app { border-bottom: 1px solid var(--rule); scroll-margin-top: 80px; }
+.integ-app summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 4px; cursor: pointer; list-style: none; font: 600 17px/1.4 var(--sans); color: var(--ink); }
+.integ-app summary::-webkit-details-marker { display: none; }
+.integ-app summary::after { content: ""; flex: none; width: 8px; height: 8px; border-right: 1.5px solid var(--ink-soft); border-bottom: 1.5px solid var(--ink-soft); transform: rotate(45deg) translateY(-2px); transition: transform 160ms; }
+.integ-app[open] summary::after { transform: rotate(-135deg) translateY(-2px); }
+.integ-app summary:hover { color: var(--accent); }
+.integ-body { padding: 0 4px 22px; }
+.integ-steps { margin: 0 0 14px; padding-left: 24px; }
+.integ-steps > li { margin-bottom: 14px; padding-left: 4px; }
+.integ-steps > li::marker { font: 600 16px/1 var(--sans); color: var(--accent); }
+.integ-ask { font-family: var(--serif); font-size: 17px; margin-top: 8px; }
+.integ-code { position: relative; margin: 8px 0 12px; border: 1px solid var(--rule); border-radius: 8px; background: var(--bg-deeper); }
+.integ-code pre { margin: 0; padding: 12px 126px 12px 14px; white-space: pre-wrap; overflow-wrap: anywhere; }
+.integ-code code { padding: 0; background: none; color: var(--ink); font-size: 14px; line-height: 1.55; }
+.integ-copy { position: absolute; top: 7px; right: 7px; padding: 6px 12px; border: 1px solid var(--rule); border-radius: 6px; background: var(--bg); color: var(--accent); font: 500 13px/1.2 var(--sans); cursor: pointer; }
+.integ-copy:hover { border-color: var(--accent); }
+.integ-fields { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0 14px; margin: 8px 0 0; }
+.integ-fields dt { font: 500 14px/1.4 var(--sans); color: var(--ink-soft); padding-top: 20px; }
+.integ-fields dd { margin: 0; }
+.integ-button { display: inline-block; margin-top: 8px; padding: 9px 16px; border: 1px solid var(--accent); border-radius: 8px; color: var(--accent); font: 500 15px/1.2 var(--sans); text-decoration: none; }
+.integ-button:hover { background: var(--accent); color: var(--bg); }
+@media (max-width: 560px) {
+  .integ-fields { grid-template-columns: 1fr; }
+  .integ-fields dt { padding-top: 6px; }
+  .integ-code pre { padding: 44px 14px 12px; }
+}
+.integ-door { margin-top: 28px; font-family: var(--serif); font-size: 17px; line-height: 1.6; color: var(--ink-soft); }
+.integ-door a { color: var(--accent); text-decoration: none; border-bottom: 1px solid var(--accent-soft); }
+.integ-door a:hover { border-bottom-color: var(--accent); }

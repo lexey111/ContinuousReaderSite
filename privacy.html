@@ -127,6 +127,9 @@
       <h3 data-i18n="privacy.census.h">Anonymous settings snapshot (with your consent)</h3>
       <p data-i18n="privacy.census.p">The apps ask once; the switch is in each app’s settings. If you agreed, once per version the app sends a short anonymous list: your look and reading theme, which features you use and roughly how often, roughly how many books you have and in which formats, and the system version. No book titles, no names, nothing that points to you. The whole list is shown in the app: “What exactly?” beside the switch. A server receives the list and keeps only what was sent, with no tracking. Without your consent nothing is sent.</p>
 
+      <h3 id="ai" data-i18n="privacy.ai.h">AI apps (ContinuousReader on the Mac)</h3>
+      <p data-i18n="privacy.ai.p">You can let an AI app on the same Mac (Claude, ChatGPT and others) read your library. This is off until you turn it on. Then the AI app can find and open your books, read their text, your highlights and notes, and your reading time; it can’t change them. What it reads goes to the company that makes it, under that company’s rules. ContinuousReader itself sends nothing, and there is no server of ours in between. Turn the access off, and the connection is cut at once. <a href="integrations.html">How it works</a></p>
+
       <h3 data-i18n="privacy.third.h">Third-party services</h3>
       <p data-i18n="privacy.third.p">The apps do not integrate any third-party analytics, crash reporting, advertising, or tracking services. The external dependencies are Apple’s own frameworks (iCloud, Translation), and — only when you turn on sync — Ably (a realtime relay for your reading position and bookmarks, which sees them only encrypted) and a Cloudflare Worker (which mints short-lived tokens that let your devices connect to that relay). Both know your account only as a random identifier we keep in your iCloud Keychain — never your name, email, or anything tied to your real identity. A bookmark’s message carries the book’s folder name and the passage you marked, encrypted on your device; neither service keeps the messages flowing through.</p>
 
@@ -204,6 +207,7 @@
         <li><a href="whats-new.html" data-i18n="foot.link.highlights">Release highlights</a></li>
         <li><a href="changelog.html" data-i18n="foot.link.changelog">What’s New</a></li>
         <li><a href="compare.html" data-i18n="foot.link.compare">Compared</a></li>
+        <li><a href="integrations.html" data-i18n="foot.link.integr">AI, voice, Spotlight</a></li>
         <li><a href="privacy.html" data-i18n="foot.link.privacy">Privacy</a></li>
         <li><a href="contact.html" data-i18n="foot.link.contact">Contact</a></li>
         <li><a href="https://www.reddit.com/r/ContinuousReader/" target="_blank" rel="noopener" data-i18n="foot.link.devlog">Dev log on Reddit</a></li>

@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>try{var t=localStorage.getItem('cr-theme');if(t==='day'||t==='night')document.documentElement.dataset.theme=t}catch(e){}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title data-i18n="meta.integr.title">AI apps, voice and Spotlight: what ContinuousReader works with</title>
+<meta name="description" data-i18n-attr="content:meta.integr.desc" content="How to connect Claude, ChatGPT, Google Antigravity or Grok Build to your library on the Mac, turn pages by voice, and find books from Siri, Shortcuts and Spotlight.">
+<link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+<meta property="og:title" data-i18n-attr="content:meta.integr.title" content="AI apps, voice and Spotlight: what ContinuousReader works with">
+<meta property="og:description" data-i18n-attr="content:meta.integr.desc" content="How to connect Claude, ChatGPT, Google Antigravity or Grok Build to your library on the Mac, turn pages by voice, and find books from Siri, Shortcuts and Spotlight.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://continuousreader.app/img/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ContinuousReader — a native reader for Mac, iPad, and iPhone">
+<meta property="og:site_name" content="ContinuousReader">
+<meta property="og:url" content="https://continuousreader.app/integrations.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://continuousreader.app/img/og-image.png">
+<link rel="canonical" href="https://continuousreader.app/integrations.html">
+<link rel="preload" href="fonts/source-serif-4-latin-opsz.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <div class="nav-brand">
+      <a href="index.html" class="nav-logo" aria-label="ContinuousReader">
+        <svg viewBox="-120 -97 240 164" xmlns="http://www.w3.org/2000/svg">
+          <path d="M -8,4 C -16,44 -62,60 -74,38 C -86,16 -66,-14 -46,-12 C -28,-10 -14,-4 -8,0 Z" fill="#2D5573"/>
+          <path d="M -6,3 C -13,38 -52,52 -62,32 C -72,14 -54,-10 -38,-9 C -22,-8 -10,-3 -6,0 Z" fill="#3A6A8E"/>
+          <path d="M -4,2 C -9,30 -42,44 -50,26 C -58,10 -44,-7 -30,-5 C -18,-4 -8,-2 -4,0 Z" fill="#4A7FA5"/>
+          <path d="M 8,4 C 16,44 62,60 74,38 C 86,16 66,-14 46,-12 C 28,-10 14,-4 8,0 Z" fill="#C05C38"/>
+          <path d="M 6,3 C 13,38 52,52 62,32 C 72,14 54,-10 38,-9 C 22,-8 10,-3 6,0 Z" fill="#D4704A"/>
+          <path d="M 4,2 C 9,30 42,44 50,26 C 58,10 44,-7 30,-5 C 18,-4 8,-2 4,0 Z" fill="#E8845A"/>
+          <path d="M -8,-2 C -24,-70 -98,-96 -112,-58 C -125,-20 -98,38 -66,33 C -42,28 -18,12 -8,0 Z" fill="#2D5573"/>
+          <path d="M -6,-2 C -20,-60 -84,-82 -98,-48 C -110,-14 -86,34 -58,28 C -36,24 -14,10 -6,0 Z" fill="#3A6A8E"/>
+          <path d="M -4,-2 C -15,-48 -70,-66 -82,-36 C -92,-8 -72,26 -48,22 C -30,18 -12,8 -4,0 Z" fill="#4A7FA5"/>
+          <path d="M 8,-2 C 24,-70 98,-96 112,-58 C 125,-20 98,38 66,33 C 42,28 18,12 8,0 Z" fill="#C05C38"/>
+          <path d="M 6,-2 C 20,-60 84,-82 98,-48 C 110,-14 86,34 58,28 C 36,24 14,10 6,0 Z" fill="#D4704A"/>
+          <path d="M 4,-2 C 15,-48 70,-66 82,-36 C 92,-8 72,26 48,22 C 30,18 12,8 4,0 Z" fill="#E8845A"/>
+          <path d="M 4,-2 C 2,-14 0,-20 0,-22 C -2,-14 -4,-6 -4,-2 C -2,-1 0,0 4,-2 Z" fill="#E8845A"/>
+          <path d="M -4,2 C -2,14 0,20 0,22 C 2,14 4,6 4,2 C 2,1 0,0 -4,2 Z" fill="#4A7FA5"/>
+          <ellipse cx="0" cy="0" rx="3" ry="3" fill="#1A1A2E"/>
+        </svg>
+      </a>
+      <span class="nav-wordmark">
+        <a href="index.html" class="nav-name">ContinuousReader<small class="nav-version" data-i18n="changelog.v110.title">1.10 “Skipper”</small></a>
+        <a href="https://read.continuousreader.app/" class="nav-read"><span data-i18n="nav.read">Just here to read? WebReader</span></a>
+      </span>
+    </div>
+    <div class="nav-links">
+      <a href="features.html" data-i18n="nav.features">Features</a>
+      <a href="platforms.html" data-i18n="nav.platforms">Platforms</a>
+      <a href="family.html" data-i18n="nav.family">Family</a>
+      <a href="compare.html" data-i18n="foot.link.compare">Compared</a>
+      <a href="download.html" data-i18n="nav.download">Download</a>
+      <button class="nav-lang" type="button">EN</button>
+    </div>
+  </div>
+</nav>
+
+<header class="page-header">
+  <div class="container-narrow">
+    <div class="page-eyebrow" data-i18n="integr.eyebrow">Integrations</div>
+    <h1 class="page-title" data-i18n="integr.title">AI, voice <em>and Spotlight</em></h1>
+    <p class="page-subtitle" data-i18n="integr.subtitle">What our readers work with, and how to set it up.</p>
+    <p class="integ-toc"><a href="#ai" data-i18n="integr.ai.h">AI apps</a><a href="#voice" data-i18n="integr.voice.h">The reader by voice</a><a href="#siri" data-i18n="integr.siri.h">Siri and Shortcuts</a><a href="#spotlight" data-i18n="integr.spot.h">Spotlight and widgets</a></p>
+  </div>
+</header>
+
+<section class="section integ">
+  <div class="container-narrow">
+    <article id="ai">
+      <h2 data-i18n="integr.ai.h">AI apps</h2>
+      <p data-i18n="integr.ai.p1">If you use Claude, ChatGPT, Antigravity or Grok Build on your Mac, connect it to ContinuousReader and ask about your own books. The AI app finds a book, reads its text, your highlights and notes, sees how long you read, and opens a book at the right place. It can’t change your books or notes.</p>
+      <h3 data-i18n="integr.ai.q.h">What you can ask</h3>
+      <ul class="integ-asks">
+        <li data-i18n="integr.g.question">What did I highlight in the last book I read?</li>
+        <li data-i18n="integr.ai.q2">Where in Moby-Dick does Ahab nail the coin to the mast? Open the book there.</li>
+        <li data-i18n="integr.ai.q3">How much did I read this week, and which books?</li>
+        <li data-i18n="integr.ai.q4">Put my notes on this book into a short summary.</li>
+      </ul>
+      <p class="integ-note" data-i18n="integr.ai.priv">The access is off until you turn it on. What an AI app reads goes to the company that makes it, under that company’s rules. ContinuousReader itself sends nothing. More in the <a href="privacy.html">privacy policy</a>.</p>
+      <h3 data-i18n="integr.how.h">How to connect</h3>
+      <p data-i18n="integr.how.p">Open the settings of ContinuousReader on the Mac, <strong>Siri &amp; AI</strong>, and turn on <strong>Access for AI apps</strong>. The button <strong>Instructions…</strong> there opens these same steps, with the texts ready to copy.</p>
+      <p class="integ-note" data-i18n="integr.how.path">The texts below are for ContinuousReader in the Applications folder.</p>
+      <div class="integ-apps">
+        <details class="integ-app" id="claude">
+          <summary><span>Claude</span></summary>
+          <div class="integ-body">
+          <p class="integ-intro" data-i18n="integr.g.claude.intro">The Claude app for the Mac.</p>
+          <ol class="integ-steps">
+            <li><span data-i18n="integr.claude.1">In ContinuousReader, press <strong>Instructions…</strong>, then <strong>Install in Claude</strong>. Claude opens and shows the extension.</span></li>
+            <li><span data-i18n="integr.g.claude.confirm">In Claude, confirm the installation.</span></li>
+            <li><span data-i18n="integr.g.ask">Ask about your books. If the app asks for permission to look into the library, allow it.</span><blockquote class="integ-ask" data-i18n="integr.g.question">What did I highlight in the last book I read?</blockquote></li>
+          </ol>
+          <p class="integ-note" data-i18n="integr.g.claude.where">The extension is kept in Claude’s settings: <strong>Settings ▸ Desktop app</strong>, the <strong>Manage</strong> button beside <strong>Extensions</strong>.</p>
+          </div>
+        </details>
+        <details class="integ-app" id="claude-code">
+          <summary><span>Claude Code</span></summary>
+          <div class="integ-body">
+          <p class="integ-intro" data-i18n="integr.g.claudecode.intro">Claude in Terminal.</p>
+          <ol class="integ-steps">
+            <li><span data-i18n="integr.g.terminal">Open Terminal, paste this line and press Return.</span><div class="integ-code"><pre><code>claude mcp add --scope user continuousreader -- '/Applications/ContinuousReader.app/Contents/Helpers/continuousreader-mcp'</code></pre></div></li>
+            <li><span data-i18n="integr.g.claudecode.start">Start Claude Code. If it is open already, quit it and start it again.</span></li>
+            <li><span data-i18n="integr.g.ask">Ask about your books. If the app asks for permission to look into the library, allow it.</span><blockquote class="integ-ask" data-i18n="integr.g.question">What did I highlight in the last book I read?</blockquote></li>
+          </ol>
+          <p class="integ-note" data-i18n="integr.g.claudecode.check">To check, type <strong>/mcp</strong> in Claude Code: the list has <strong>continuousreader</strong>, connected.</p>
+          </div>
+        </details>
+        <details class="integ-app" id="chatgpt">
+          <summary><span>ChatGPT, Codex</span></summary>
+          <div class="integ-body">
+          <p class="integ-intro" data-i18n="integr.g.chatgpt.intro">The ChatGPT app for the Mac. The site chatgpt.com can’t see the library on your Mac.</p>
+          <ol class="integ-steps">
+            <li><span data-i18n="integr.g.chatgpt.open">In ChatGPT, open <strong>Settings ▸ MCP servers</strong> and press <strong>Add server</strong>.</span></li>
+            <li><span data-i18n="integr.g.chatgpt.fill">Choose <strong>STDIO</strong> and fill in the name and the command.</span><dl class="integ-fields"><dt data-i18n="integr.g.name">Name</dt><dd><div class="integ-code"><pre><code>continuousreader</code></pre></div></dd><dt data-i18n="integr.g.command">Command</dt><dd><div class="integ-code"><pre><code>/Applications/ContinuousReader.app/Contents/Helpers/continuousreader-mcp</code></pre></div></dd></dl></li>
+            <li><span data-i18n="integr.g.chatgpt.save">Save, then press <strong>Restart</strong>.</span></li>
+            <li><span data-i18n="integr.g.ask">Ask about your books. If the app asks for permission to look into the library, allow it.</span><blockquote class="integ-ask" data-i18n="integr.g.question">What did I highlight in the last book I read?</blockquote></li>
+          </ol>
+          <p class="integ-note" data-i18n="integr.g.chatgpt.check">To check, type <strong>/mcp</strong> in the message field: the list has <strong>continuousreader</strong>.</p>
+          <h4 data-i18n="integr.g.otherway">Another way</h4>
+          <p data-i18n="integr.g.chatgpt.codex">If you have Codex in Terminal, this line does the same. The app and Codex share these settings: once is enough.</p>
+          <div class="integ-code"><pre><code>codex mcp add continuousreader -- '/Applications/ContinuousReader.app/Contents/Helpers/continuousreader-mcp'</code></pre></div>
+          </div>
+        </details>
+        <details class="integ-app" id="gemini">
+          <summary><span>Google Antigravity (Gemini)</span></summary>
+          <div class="integ-body">
+          <p class="integ-intro" data-i18n="integr.g.gemini.intro">Google’s app for this is Antigravity. The Gemini site can’t see the library on your Mac.</p>
+          <ol class="integ-steps">
+            <li><span data-i18n="integr.g.terminal">Open Terminal, paste this line and press Return.</span><div class="integ-code"><pre><code>agy mcp add continuousreader -- '/Applications/ContinuousReader.app/Contents/Helpers/continuousreader-mcp'</code></pre></div></li>
+            <li><span data-i18n="integr.g.gemini.start">Start Antigravity in Terminal: the command is <strong>agy</strong>. If it is open already, quit it and start it again.</span></li>
+            <li><span data-i18n="integr.g.ask">Ask about your books. If the app asks for permission to look into the library, allow it.</span><blockquote class="integ-ask" data-i18n="integr.g.question">What did I highlight in the last book I read?</blockquote></li>
+          </ol>
+          <p class="integ-note" data-i18n="integr.g.gemini.check">To check, type <strong>/mcp</strong> there: <strong>continuousreader</strong> has a tick.</p>
+          <h4 data-i18n="integr.g.otherway">Another way</h4>
+          <p data-i18n="integr.g.gemini.app">In the Antigravity app: open <strong>Plugins ▸ Installed ▸ MCP Servers</strong>, press <strong>Copy Config File Path</strong> and put this text into that file. If the file isn’t empty, add to what is there.</p>
+          <div class="integ-code"><pre><code>{
+  "mcpServers": {
+    "continuousreader": {
+      "command": "/Applications/ContinuousReader.app/Contents/Helpers/continuousreader-mcp"
+    }
+  }
+}</code></pre></div>
+          <p data-i18n="integr.g.gemini.cli">If you have Gemini CLI through your company, paste this line into Terminal.</p>
+          <div class="integ-code"><pre><code>gemini mcp add --scope user continuousreader '/Applications/ContinuousReader.app/Contents/Helpers/continuousreader-mcp'</code></pre></div>
+          </div>
+        </details>
+        <details class="integ-app" id="grok-build">
+          <summary><span>Grok Build (Cursor)</span></summary>
+          <div class="integ-body">
+          <p class="integ-intro" data-i18n="integr.g.grok.intro">The app that was called Cursor.</p>
+          <ol class="integ-steps">
+            <li><span data-i18n="integr.g.grok.add">Press the button: Grok Build opens and asks about the new server.</span><p><a class="integ-button" href="cursor://anysphere.cursor-deeplink/mcp/install?name=continuousreader&amp;config=eyJjb21tYW5kIjoiL0FwcGxpY2F0aW9ucy9Db250aW51b3VzUmVhZGVyLmFwcC9Db250ZW50cy9IZWxwZXJzL2NvbnRpbnVvdXNyZWFkZXItbWNwIn0%3D" data-i18n="integr.g.grok.button">Add to Grok Build</a></p></li>
+            <li><span data-i18n="integr.g.grok.confirm">Confirm it there.</span></li>
+            <li><span data-i18n="integr.g.ask">Ask about your books. If the app asks for permission to look into the library, allow it.</span><blockquote class="integ-ask" data-i18n="integr.g.question">What did I highlight in the last book I read?</blockquote></li>
+          </ol>
+          <h4 data-i18n="integr.g.otherway">Another way</h4>
+          <p data-i18n="integr.g.grok.file">By hand: put this text into the file <strong>~/.cursor/mcp.json</strong> (the folder has kept the old name). If the file isn’t empty, add to what is there.</p>
+          <div class="integ-code"><pre><code>{
+  "mcpServers": {
+    "continuousreader": {
+      "command": "/Applications/ContinuousReader.app/Contents/Helpers/continuousreader-mcp"
+    }
+  }
+}</code></pre></div>
+          </div>
+        </details>
+        <details class="integ-app" id="other">
+          <summary><span data-i18n="integr.g.other.title">Another app</span></summary>
+          <div class="integ-body">
+          <p class="integ-intro" data-i18n="integr.g.other.intro">Any app that speaks MCP, the common way for AI apps to work with other programs.</p>
+          <ol class="integ-steps">
+            <li><span data-i18n="integr.g.other.find">In the app’s settings, find where <strong>MCP</strong> servers are added.</span></li>
+            <li><span data-i18n="integr.g.other.fill">Add a local server (<strong>STDIO</strong>) with this name and command.</span><dl class="integ-fields"><dt data-i18n="integr.g.name">Name</dt><dd><div class="integ-code"><pre><code>continuousreader</code></pre></div></dd><dt data-i18n="integr.g.command">Command</dt><dd><div class="integ-code"><pre><code>/Applications/ContinuousReader.app/Contents/Helpers/continuousreader-mcp</code></pre></div></dd></dl></li>
+            <li><span data-i18n="integr.g.ask">Ask about your books. If the app asks for permission to look into the library, allow it.</span><blockquote class="integ-ask" data-i18n="integr.g.question">What did I highlight in the last book I read?</blockquote></li>
+          </ol>
+          <h4 data-i18n="integr.g.otherway">Another way</h4>
+          <p data-i18n="integr.g.other.file">If the app keeps its settings in a file, put this text there. If the file isn’t empty, add to what is there.</p>
+          <div class="integ-code"><pre><code>{
+  "mcpServers": {
+    "continuousreader": {
+      "command": "/Applications/ContinuousReader.app/Contents/Helpers/continuousreader-mcp"
+    }
+  }
+}</code></pre></div>
+          </div>
+        </details>
+      </div>
+      <h3 data-i18n="integr.g.trouble">If it doesn’t connect</h3>
+      <ul>
+        <li data-i18n="integr.g.trouble.access">See that the access above is on.</li>
+        <li data-i18n="integr.g.trouble.restart">Quit the AI app and open it again: many look for new servers only as they start.</li>
+        <li data-i18n="integr.g.trouble.moved">If you have moved ContinuousReader to another folder, connect the app again.</li>
+      </ul>
+      <h3 data-i18n="integr.ipad.h">On the iPhone and iPad</h3>
+      <p data-i18n="integr.ipad.p">There one app can’t connect to another like this, but the Shortcuts app joins them. The action <strong>Get Notes</strong> gives your highlights and notes, <strong>Get Text from Book</strong> a passage of a book. Put the action of Apple’s model, ChatGPT or Claude after it, and write what you want done.</p>
+    </article>
+
+    <article id="voice">
+      <h2 data-i18n="integr.voice.h">The reader by voice</h2>
+      <p data-i18n="integr.voice.p1">Turn on <strong>Listen while a book is open</strong> in the settings, <strong>Siri &amp; AI</strong>. While a book is open, the app listens for these commands. Say one on its own, with a pause: inside a sentence the same words do nothing. You can give a command words of your own.</p>
+      <ul class="integ-chips">
+        <li data-i18n="integr.v.nextPage">Next page</li>
+        <li data-i18n="integr.v.previousPage">Previous page</li>
+        <li data-i18n="integr.v.nextChapter">Next chapter</li>
+        <li data-i18n="integr.v.previousChapter">Previous chapter</li>
+        <li data-i18n="integr.v.chapter">Go to a chapter</li>
+        <li data-i18n="integr.v.contents">Show the contents</li>
+        <li data-i18n="integr.v.textBigger">Bigger text</li>
+        <li data-i18n="integr.v.textSmaller">Smaller text</li>
+        <li data-i18n="integr.v.theme">Page color</li>
+        <li data-i18n="integr.v.dayNight">Day or night</li>
+        <li data-i18n="integr.v.addBookmark">Add a bookmark</li>
+        <li data-i18n="integr.v.close">Close the book</li>
+      </ul>
+      <p class="integ-note" data-i18n="integr.voice.p2">Speech is recognised on the device; the sound is not recorded or sent anywhere. It works in ContinuousReader, PlainReader and JustReader, in eight languages, on iOS 26, iPadOS 26 and macOS 26 or later.</p>
+    </article>
+
+    <article id="siri">
+      <h2 data-i18n="integr.siri.h">Siri and Shortcuts</h2>
+      <p data-i18n="integr.siri.p1">Some of the phrases for Siri. PlainReader and JustReader have theirs, with their own names.</p>
+      <ul class="integ-asks">
+        <li data-i18n="integr.siri.continue">Continue reading in ContinuousReader</li>
+        <li data-i18n="integr.siri.current">What am I reading in ContinuousReader</li>
+        <li data-i18n="integr.siri.time">How much did I read today in ContinuousReader</li>
+        <li data-i18n="integr.siri.find">Find books in ContinuousReader</li>
+        <li data-i18n="integr.siri.close">Close the book in ContinuousReader</li>
+      </ul>
+      <p data-i18n="integr.siri.p2">The same actions are in the Shortcuts app: put them into shortcuts of your own, or give one to the Action button of the iPhone. ContinuousReader answers queries there too: unread science fiction, say, or the books added last week.</p>
+    </article>
+
+    <article id="spotlight">
+      <h2 data-i18n="integr.spot.h">Spotlight and widgets</h2>
+      <p data-i18n="integr.spot.p1">Your books show up in the system search: type a title or an author, and the book opens where you stopped.</p>
+      <p data-i18n="integr.spot.p2">One widget holds the book you are reading: a tap goes on with it. Another shows your reading time. JustReader has a third, with the three books read last.</p>
+    </article>
+
+    <p class="cmp-end" data-i18n="integr.end">ContinuousReader is free for up to 25 books; one purchase removes the limit, with no subscription. <a href="download.html">Download</a></p>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="brand-line">
+        <span class="nav-logo" aria-hidden="true">
+          <svg viewBox="-120 -97 240 164" xmlns="http://www.w3.org/2000/svg">
+          <path d="M -8,4 C -16,44 -62,60 -74,38 C -86,16 -66,-14 -46,-12 C -28,-10 -14,-4 -8,0 Z" fill="#2D5573"/>
+          <path d="M -6,3 C -13,38 -52,52 -62,32 C -72,14 -54,-10 -38,-9 C -22,-8 -10,-3 -6,0 Z" fill="#3A6A8E"/>
+          <path d="M -4,2 C -9,30 -42,44 -50,26 C -58,10 -44,-7 -30,-5 C -18,-4 -8,-2 -4,0 Z" fill="#4A7FA5"/>
+          <path d="M 8,4 C 16,44 62,60 74,38 C 86,16 66,-14 46,-12 C 28,-10 14,-4 8,0 Z" fill="#C05C38"/>
+          <path d="M 6,3 C 13,38 52,52 62,32 C 72,14 54,-10 38,-9 C 22,-8 10,-3 6,0 Z" fill="#D4704A"/>
+          <path d="M 4,2 C 9,30 42,44 50,26 C 58,10 44,-7 30,-5 C 18,-4 8,-2 4,0 Z" fill="#E8845A"/>
+          <path d="M -8,-2 C -24,-70 -98,-96 -112,-58 C -125,-20 -98,38 -66,33 C -42,28 -18,12 -8,0 Z" fill="#2D5573"/>
+          <path d="M -6,-2 C -20,-60 -84,-82 -98,-48 C -110,-14 -86,34 -58,28 C -36,24 -14,10 -6,0 Z" fill="#3A6A8E"/>
+          <path d="M -4,-2 C -15,-48 -70,-66 -82,-36 C -92,-8 -72,26 -48,22 C -30,18 -12,8 -4,0 Z" fill="#4A7FA5"/>
+          <path d="M 8,-2 C 24,-70 98,-96 112,-58 C 125,-20 98,38 66,33 C 42,28 18,12 8,0 Z" fill="#C05C38"/>
+          <path d="M 6,-2 C 20,-60 84,-82 98,-48 C 110,-14 86,34 58,28 C 36,24 14,10 6,0 Z" fill="#D4704A"/>
+          <path d="M 4,-2 C 15,-48 70,-66 82,-36 C 92,-8 72,26 48,22 C 30,18 12,8 4,0 Z" fill="#E8845A"/>
+          <path d="M 4,-2 C 2,-14 0,-20 0,-22 C -2,-14 -4,-6 -4,-2 C -2,-1 0,0 4,-2 Z" fill="#E8845A"/>
+          <path d="M -4,2 C -2,14 0,20 0,22 C 2,14 4,6 4,2 C 2,1 0,0 -4,2 Z" fill="#4A7FA5"/>
+          <ellipse cx="0" cy="0" rx="3" ry="3" fill="#1A1A2E"/>
+        </svg>
+        </span>
+        <span>ContinuousReader</span>
+      </div>
+      <p class="footer-tagline" data-i18n="foot.tagline">Built for readers who don’t just browse.</p>
+    </div>
+    <div class="footer-col">
+      <h5 data-i18n="foot.col.product">Product</h5>
+      <ul class="feature-list feature-list--inline">
+        <li><a href="features.html" data-i18n="nav.features">Features</a></li>
+        <li><a href="platforms.html" data-i18n="nav.platforms">Platforms</a></li>
+        <li><a href="family.html" data-i18n="nav.family">Family</a></li>
+        <li><a href="download.html" data-i18n="nav.download">Download</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5 data-i18n="foot.col.info">Info</h5>
+      <ul class="feature-list feature-list--inline">
+        <li><a href="whats-new.html" data-i18n="foot.link.highlights">Release highlights</a></li>
+        <li><a href="changelog.html" data-i18n="foot.link.changelog">What’s New</a></li>
+        <li><a href="compare.html" data-i18n="foot.link.compare">Compared</a></li>
+        <li><a href="integrations.html" data-i18n="foot.link.integr">AI, voice, Spotlight</a></li>
+        <li><a href="privacy.html" data-i18n="foot.link.privacy">Privacy</a></li>
+        <li><a href="contact.html" data-i18n="foot.link.contact">Contact</a></li>
+        <li><a href="https://www.reddit.com/r/ContinuousReader/" target="_blank" rel="noopener" data-i18n="foot.link.devlog">Dev log on Reddit</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5 data-i18n="foot.col.language">Language</h5>
+      <ul class="feature-list feature-list--inline">
+        <li><a href="#" data-lang="en">English</a></li>
+        <li><a href="#" data-lang="ru">Русский</a></li>
+        <li><a href="#" data-lang="uk">Українська</a></li>
+        <li><a href="#" data-lang="es">Español</a></li>
+        <li><a href="#" data-lang="fr">Français</a></li>
+        <li><a href="#" data-lang="de">Deutsch</a></li>
+        <li><a href="#" data-lang="zh">简体中文</a></li>
+        <li><a href="#" data-lang="ja">日本語</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span data-i18n="foot.copy">© 2026 ContinuousReader. Developed by Oleksii Koshkin.</span>
+    <span data-i18n="foot.signoff">A reader’s reader.</span>
+    <span class="footer-mt-note" data-i18n="foot.mtNote"></span>
+  </div>
+</footer>
+
+<script src="js/i18n.js"></script>
+<script src="js/main.js"></script>
+<script>
+// Copy beside each text; an app named in the address (#claude) opens.
+(function () {
+  document.querySelectorAll('.integ-code').forEach(function (box) {
+    if (!navigator.clipboard) return;
+    var key = document.createElement('button');
+    key.type = 'button';
+    key.className = 'integ-copy';
+    key.setAttribute('data-i18n', 'integr.copy');
+    key.textContent = 'Copy';
+    key.addEventListener('click', function () {
+      navigator.clipboard.writeText(box.querySelector('code').textContent).then(function () {
+        key.textContent = '✓';
+        setTimeout(function () {
+          var words = window.CR_I18N && window.CR_I18N.translations;
+          var lang = document.documentElement.lang.indexOf('zh') === 0 ? 'zh' : document.documentElement.lang;
+          key.textContent = (words && words[lang] && words[lang]['integr.copy']) || 'Copy';
+        }, 1500);
+      });
+    });
+    box.appendChild(key);
+  });
+  function open() {
+    var app = location.hash && document.querySelector('details' + location.hash);
+    if (app) { app.open = true; app.scrollIntoView(); }
+  }
+  window.addEventListener('hashchange', open);
+  open();
+})();
+</script>
+
+  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3e1030353e074be59240a656f79267da"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
