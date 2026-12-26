@@ -10,12 +10,12 @@ One picture explains the family: JustReader is the nightstand, PlainReader is th
 
 - **ContinuousReader** (free up to 25 books, then $19.99 once) — full reading workspace: library with folders and global full-text search, iCloud sync, OPDS catalogs with watchers, mass import, reading statistics
 - **PlainReader** (free up to 25 books, then $6.99 once) — a long shelf in named, coloured categories that fold away, each book in its own place with its own position; no collection to manage. Tags, a rating and several colours per book, ten facets (category, author, series, genre, colour, tag, language, recent…), conditions with and / or / not, OPDS browser, a searchable history
-- **JustReader** (free, completely and for good) — three active books; the closed ones go to a history of ten and load again in one tap. Books from a link. The same engine, typography, themes, translation and Read Aloud
+- **JustReader** (free, completely and for good) — up to ten active books, as a card, a grid or a gallery; the closed ones go to a history of 25 and load again in one tap. Books from a link. The same engine, typography, themes, translation and Read Aloud
 
 Beyond Apple:
 
 - **WebReader** (free, https://read.continuousreader.app) — the same page engine in any modern browser, on any system. Three active books; EPUB, FB2, MOBI, AZW3, PDF, CBZ, Markdown, TXT and HTML (and their ZIPs); palettes, typefaces, one to four columns, paper and borders; eight interface languages; installable and offline. Books are read on the device and never uploaded.
-- **NanoReader** (free, beta; https://continuousreader.app/nanoreader.html) — JustReader for Windows, Linux and Mac as a program of its own: three active books and a history, marks in seven colours, notes and a comment on the book, export to Markdown, CSV, JSON and RIS (Zotero), a reading journal and statistics, contents and search in a window of their own, day, Twilight and night.
+- **NanoReader** (free, beta; https://continuousreader.app/nanoreader.html) — a smaller JustReader for Windows, Linux and Mac as a program of its own: three active books and a history, marks in seven colours, notes and a comment on the book, export to Markdown, CSV, JSON and RIS (Zotero), a reading journal and statistics, contents and search in a window of their own, day, Twilight and night.
 
 The three Apple apps share the ReaderCore engine (local Swift Package), so the reading experience — themes, typography, navigation modes, translation, Read Aloud, bookmarks, per-book notes, reading statistics and the Book Card — is the same in all of them. What differs is how much collection management sits on top.
 
@@ -48,12 +48,15 @@ The three Apple apps share the ReaderCore engine (local Swift Package), so the r
 - Three view modes: list, cards (continuous size slider), table (native on Mac)
 - Nested virtual folders, several colours per book (7), tags and a rating, genres, Trash with soft delete
 - Ten facets in the sidebar (folders, recent, authors, co-authors, series, genres, colours, languages, tags, rating) and conditions built of several picks with and / or / not
+- Smart Lists: the reader sets the conditions once (a colour, a tag, an author, how much is read) and the books that fit gather by themselves
+- Seven sort options, by size among them
+- A terminal over the library on the Mac (⌘K): cd, ls, find, open. PlainReader and JustReader have a command line in the BookCommander skin
 - A reading filter (not started, reading, finished) wherever you are; a System interface on Mac and iPad (split view, inspector)
 - OPDS catalog browser with shortcuts and watchers (watchers diff feeds against the library and flag books you don't own yet)
 - Mass import walking folder trees, deduplicating, and replicating the source structure as folders (Mac)
 - Book Card with tabs (Cover/Images/Info/Notes/Bookmarks/Stats) — shared by all three apps; only ContinuousReader can edit a book's own details
 - Global search across the full text of every book in the library, jumping straight to the hit
-- Interface depth (Flat / Standard / Deep) and an accent colour that reaches every window and sheet
+- Interface depth (Flat / Standard / Deep), the Minimalism look and an accent colour that reaches every window and sheet
 - Rich text notes editor per book
 - Reading statistics dashboard + shareable HTML reports
 - Self-contained library folder — copy it anywhere for a backup; custom library location (Mac)
@@ -76,8 +79,9 @@ The three Apple apps share the ReaderCore engine (local Swift Package), so the r
 - **Minimum OS**: iOS 17.0, macOS 14.0
 - **Storage**: SwiftData (local), iCloud KV Store + iCloud Drive (sync)
 - **Book storage**: Clean HTML files on disk with readable slug-based folder names
-- **Shipped version**: 1.10 "Skipper" (December 2026) for ContinuousReader, JustReader and PlainReader — the number tracks the shared engine generation, not each app
-- **Release highlights** (what changed in 1.10, with pictures): https://continuousreader.app/whats-new.html
+- **Shipped version**: 1.11 "Holly Blue" (December 2026) for ContinuousReader, JustReader and PlainReader — the number tracks the shared engine generation, not each app
+- **Release highlights** (what changed in 1.11, with pictures): https://continuousreader.app/whats-new.html
+- **1.10 highlights**: https://continuousreader.app/whats-new-1-10.html
 - **1.9 and 1.9.1 highlights**: https://continuousreader.app/whats-new-1-9.html
 - **1.8 highlights**: https://continuousreader.app/whats-new-1-8.html
 - **1.7 highlights**: https://continuousreader.app/whats-new-1-7.html

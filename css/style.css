@@ -4188,7 +4188,7 @@ html:not(.js) .wiz-progress { display: none; }
 /* Narrow phones: the footer's two columns may shrink, and a Han headline
    too long for the line breaks rather than running off. */
 .footer-col { min-width: 0; }
-@media (max-width: 380px) { .footer-inner { gap: 28px 20px; } }
+@media (max-width: 430px) { .footer-inner { gap: 28px 20px; } }
 /* 320 pt (a small iPhone with Display Zoom): nothing past the edge. */
 @media (max-width: 350px) {
   .footer-inner { grid-template-columns: 1fr; }

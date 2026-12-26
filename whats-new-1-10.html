@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>try{var t=localStorage.getItem('cr-theme');if(t==='day'||t==='night')document.documentElement.dataset.theme=t}catch(e){}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title data-i18n="meta.whatsnew110.title">1.10 “Skipper” — Release highlights — ContinuousReader</title>
+<meta name="description" data-i18n-attr="content:meta.whatsnew110.desc" content="What changed in ContinuousReader, PlainReader and JustReader 1.10, with pictures: Year in Books, fonts of your own, a book with its notes in one file, a gallery of covers in JustReader, the Statistics widget, everything from the keyboard on the Mac.">
+<link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+<meta property="og:title" data-i18n-attr="content:meta.whatsnew110.title" content="1.10 “Skipper” — Release highlights — ContinuousReader">
+<meta property="og:description" data-i18n-attr="content:meta.whatsnew110.desc" content="What changed in ContinuousReader, PlainReader and JustReader 1.10, with pictures: Year in Books, fonts of your own, a book with its notes in one file, a gallery of covers in JustReader, the Statistics widget, everything from the keyboard on the Mac.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://continuousreader.app/img/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ContinuousReader — a native reader for Mac, iPad, and iPhone">
+<meta property="og:site_name" content="ContinuousReader">
+<meta property="og:url" content="https://continuousreader.app/whats-new-1-10.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://continuousreader.app/img/og-image.png">
+<link rel="canonical" href="https://continuousreader.app/whats-new-1-10.html">
+<link rel="preload" href="fonts/source-serif-4-latin-opsz.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <div class="nav-brand">
+      <a href="index.html" class="nav-logo" aria-label="ContinuousReader">
+        <svg viewBox="-120 -97 240 164" xmlns="http://www.w3.org/2000/svg">
+          <path d="M -8,4 C -16,44 -62,60 -74,38 C -86,16 -66,-14 -46,-12 C -28,-10 -14,-4 -8,0 Z" fill="#2D5573"/>
+          <path d="M -6,3 C -13,38 -52,52 -62,32 C -72,14 -54,-10 -38,-9 C -22,-8 -10,-3 -6,0 Z" fill="#3A6A8E"/>
+          <path d="M -4,2 C -9,30 -42,44 -50,26 C -58,10 -44,-7 -30,-5 C -18,-4 -8,-2 -4,0 Z" fill="#4A7FA5"/>
+          <path d="M 8,4 C 16,44 62,60 74,38 C 86,16 66,-14 46,-12 C 28,-10 14,-4 8,0 Z" fill="#C05C38"/>
+          <path d="M 6,3 C 13,38 52,52 62,32 C 72,14 54,-10 38,-9 C 22,-8 10,-3 6,0 Z" fill="#D4704A"/>
+          <path d="M 4,2 C 9,30 42,44 50,26 C 58,10 44,-7 30,-5 C 18,-4 8,-2 4,0 Z" fill="#E8845A"/>
+          <path d="M -8,-2 C -24,-70 -98,-96 -112,-58 C -125,-20 -98,38 -66,33 C -42,28 -18,12 -8,0 Z" fill="#2D5573"/>
+          <path d="M -6,-2 C -20,-60 -84,-82 -98,-48 C -110,-14 -86,34 -58,28 C -36,24 -14,10 -6,0 Z" fill="#3A6A8E"/>
+          <path d="M -4,-2 C -15,-48 -70,-66 -82,-36 C -92,-8 -72,26 -48,22 C -30,18 -12,8 -4,0 Z" fill="#4A7FA5"/>
+          <path d="M 8,-2 C 24,-70 98,-96 112,-58 C 125,-20 98,38 66,33 C 42,28 18,12 8,0 Z" fill="#C05C38"/>
+          <path d="M 6,-2 C 20,-60 84,-82 98,-48 C 110,-14 86,34 58,28 C 36,24 14,10 6,0 Z" fill="#D4704A"/>
+          <path d="M 4,-2 C 15,-48 70,-66 82,-36 C 92,-8 72,26 48,22 C 30,18 12,8 4,0 Z" fill="#E8845A"/>
+          <path d="M 4,-2 C 2,-14 0,-20 0,-22 C -2,-14 -4,-6 -4,-2 C -2,-1 0,0 4,-2 Z" fill="#E8845A"/>
+          <path d="M -4,2 C -2,14 0,20 0,22 C 2,14 4,6 4,2 C 2,1 0,0 -4,2 Z" fill="#4A7FA5"/>
+          <ellipse cx="0" cy="0" rx="3" ry="3" fill="#1A1A2E"/>
+        </svg>
+      </a>
+      <span class="nav-wordmark">
+        <a href="index.html" class="nav-name">ContinuousReader<small class="nav-version" data-i18n="changelog.v111.title">1.11 “Holly Blue”</small></a>
+        <a href="https://read.continuousreader.app/" class="nav-read"><span data-i18n="nav.read">Just here to read? WebReader</span></a>
+      </span>
+    </div>
+    <div class="nav-links">
+      <a href="features.html" data-i18n="nav.features">Features</a>
+      <a href="platforms.html" data-i18n="nav.platforms">Platforms</a>
+      <a href="family.html" data-i18n="nav.family">Family</a>
+      <a href="compare.html" data-i18n="foot.link.compare">Compared</a>
+      <a href="download.html" data-i18n="nav.download">Download</a>
+      <button class="nav-lang" type="button">EN</button>
+    </div>
+  </div>
+</nav>
+
+<header class="page-header wn-header">
+  <div class="container-narrow">
+    <div class="page-eyebrow" data-i18n="whatsnew.header.eyebrow">Release highlights</div>
+    <div class="wn-title-row">
+      <img class="release-butterfly" src="img/butterfly-skipper.webp" alt="" aria-hidden="true">
+      <h1 class="page-title" data-i18n="whatsnew110.header.title">1.10 <em>“Skipper”</em></h1>
+    </div>
+    <p class="release-motto">“At the helm” <span class="release-motto-note" data-i18n="changelog.v110.motto">— everything from the keyboard, and faster</span></p>
+    <p class="page-subtitle" data-i18n="whatsnew110.header.subtitle">December 2026. Year in Books, fonts of your own, a book with its notes in one file. A gallery of covers in JustReader. On the Mac everything is available from the keyboard. Below are the main things, with pictures; every change, item by item, is in the changelog.</p>
+    <nav class="wn-archive" aria-label="Earlier releases">
+      <span class="wn-archive-h" data-i18n="whatsnew.archive.h">Earlier releases</span>
+      <a href="whats-new-1-9.html" data-i18n="whatsnew.archive.v19">Highlights of 1.9 “Painted Lady”</a>
+      <a href="whats-new-1-8.html" data-i18n="whatsnew.archive.v18">Highlights of 1.8 “Map”</a>
+      <a href="whats-new-1-7.html" data-i18n="whatsnew.archive.v17">Highlights of 1.7 “Orient Express”</a>
+      <a href="whats-new-1-6.html" data-i18n="whatsnew.archive.v16">Highlights of 1.6 “Make yourself comfortable”</a>
+      <a href="whats-new-1-5.html" data-i18n="whatsnew.archive.v15">Highlights of 1.5 “I like to move it”</a>
+    </nav>
+  </div>
+</header>
+
+<section class="section wn-section reveal">
+  <div class="container-narrow">
+    <div class="feature-body">
+      <h2 class="section-h2 wn-h" data-i18n="whatsnew110.s1.h">Year in Books</h2>
+      <p data-i18n="whatsnew110.s1.p1">Statistics ▸ Year: how many books you read and how many you finished, how many days you read, the covers of the finished books. In all three apps.</p>
+      <div class="screenshot">
+        <img width="1600" height="1000" loading="lazy" decoding="async" src="img/screenshots/wn110-year.webp" alt="The Year in Books card: the year’s numbers and the covers of the finished books" data-i18n-attr="alt:whatsnew110.s1.alt">
+      </div>
+      <p data-i18n="whatsnew110.s1.p2">Save the card as a picture or send it.</p>
+    </div>
+  </div>
+</section>
+<section class="section wn-section alt-bg reveal">
+  <div class="container-narrow">
+    <div class="feature-body">
+      <h2 class="section-h2 wn-h" data-i18n="whatsnew110.s2.h">A gallery of covers in JustReader</h2>
+      <p data-i18n="whatsnew110.s2.p1">Show the slots as a carousel: the current book stands in front, the others turn past.</p>
+      <div class="screenshot">
+        <img width="1600" height="1000" loading="lazy" decoding="async" src="img/screenshots/wn110-gallery.webp" alt="JustReader on the Mac: three covers as a carousel, the current book in front" data-i18n-attr="alt:whatsnew110.s2.alt">
+      </div>
+      <p data-i18n="whatsnew110.s2.p2">Turn it on in the ⋮ menu, under “Book view”. The gallery is there under the Default and System skins.</p>
+    </div>
+  </div>
+</section>
+<section class="section wn-section reveal">
+  <div class="container-narrow">
+    <div class="feature-body">
+      <h2 class="section-h2 wn-h" data-i18n="whatsnew110.s3.h">Fonts of your own</h2>
+      <p data-i18n="whatsnew110.s3.p1">Add a .ttf, .otf or .woff2 font, or pick a system font, and the book is shown in it.</p>
+      <div class="screenshot">
+        <img width="1600" height="1000" loading="lazy" decoding="async" src="img/screenshots/wn110-fonts.webp" alt="The reader’s font menu: add a font from a file or a system font" data-i18n-attr="alt:whatsnew110.s3.alt">
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section wn-section alt-bg reveal">
+  <div class="container-narrow">
+    <div class="feature-body">
+      <h2 class="section-h2 wn-h" data-i18n="whatsnew110.s4.h">A book with its notes in one file</h2>
+      <p data-i18n="whatsnew110.s4.p1">Export a book with its notes, bookmarks and reading position. Export it from your ContinuousReader and give it to someone else: they open it in JustReader. Save the .crbook file anywhere or send it by AirDrop.</p>
+      <div class="screenshot">
+        <img width="1600" height="1000" loading="lazy" decoding="async" src="img/screenshots/wn110-crbook.webp" alt="JustReader on the Mac: the book’s menu with “Export as .crbook…”" data-i18n-attr="alt:whatsnew110.s4.alt">
+      </div>
+      <p data-i18n="whatsnew110.s4.p2">It opens in any app of the family, and if the book is already there, the notes are added to it. In PlainReader and ContinuousReader you can choose several books: they go as one archive or as separate files. JustReader puts such books into free slots.</p>
+    </div>
+  </div>
+</section>
+<section class="section wn-section reveal">
+  <div class="container-narrow">
+    <div class="feature-body">
+      <h2 class="section-h2 wn-h" data-i18n="whatsnew110.s5.h">Pictures from the book</h2>
+      <p data-i18n="whatsnew110.s5.p1">On iPhone and iPad a picture opens full screen, to save or to send. From the book card, open the book right at the picture.</p>
+      <div class="screenshot">
+        <img width="1600" height="1000" loading="lazy" decoding="async" src="img/screenshots/wn110-pictures.webp" alt="A book’s pictures on iPhone: the list, one picture opened, and the same full screen" data-i18n-attr="alt:whatsnew110.s5.alt">
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section wn-section alt-bg reveal">
+  <div class="container-narrow">
+    <div class="feature-body">
+      <h2 class="section-h2 wn-h" data-i18n="whatsnew110.s6.h">The Statistics widget</h2>
+      <p data-i18n="whatsnew110.s6.p1">A day, a week or a month, with a chart. Click or tap it, and the statistics open.</p>
+      <div class="screenshot">
+        <img width="1600" height="1000" loading="lazy" decoding="async" src="img/screenshots/wn110-widget.webp" alt="The Statistics widget in three sizes: today, the week with a chart, the month" data-i18n-attr="alt:whatsnew110.s6.alt">
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section wn-section reveal">
+  <div class="container-narrow">
+    <div class="feature-body">
+      <h2 class="section-h2 wn-h" data-i18n="whatsnew110.s7.h">Everything from the keyboard</h2>
+      <p data-i18n="whatsnew110.s7.p1">On the Mac every action is available from the keyboard. Tab and the arrows go through every window and dialog, Space and Return press, Esc goes back. A ring shows where you are.</p>
+      <div class="screenshot">
+        <img width="1600" height="1000" loading="lazy" decoding="async" src="img/screenshots/wn110-keys.webp" alt="ContinuousReader on the Mac: four books selected and their menu opened from the keyboard" data-i18n-attr="alt:whatsnew110.s7.alt">
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section wn-section alt-bg reveal">
+  <div class="container-narrow">
+    <div class="feature-body">
+      <h2 class="section-h2 wn-h" data-i18n="whatsnew110.s8.h">And also</h2>
+      <ul class="changelog-list">
+        <li data-i18n="whatsnew110.s8.li1">ContinuousReader: each OPDS watcher has its card — which folder the books go to, with which colours and tags. The import log shows what came and when.</li>
+        <li data-i18n="whatsnew110.s8.li2">ContinuousReader: the Folder tab in the info panel — the folder of the book and what to do with it.</li>
+        <li data-i18n="whatsnew110.s8.li3">ContinuousReader: comics and albums export to EPUB with a fixed layout.</li>
+        <li data-i18n="whatsnew110.s8.li4">A file can be previewed before it is imported. On the book card a cover can come from Photos.</li>
+        <li data-i18n="whatsnew110.s8.li5">JustReader: a closed book can go back to a slot right from the journal.</li>
+        <li data-i18n="whatsnew110.s8.li6">Long books on iPad no longer hang, and big libraries scroll faster.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section class="section reveal">
+  <div class="container-narrow">
+    <div class="feature-body wn-close">
+      <p data-i18n="whatsnew19.close.p">That is the picture. The full list, item by item, is in the <a href="changelog.html">changelog</a>.</p>
+      <p class="wn-links">
+        <a href="changelog.html" class="cta-secondary" data-i18n="whatsnew.close.changelog">Read the changelog</a>
+        <a href="download.html" class="cta-secondary" data-i18n="whatsnew.close.download">Get the apps</a>
+      </p>
+    </div>
+  </div>
+</section>
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="brand-line">
+        <span class="nav-logo" aria-hidden="true">
+          <svg viewBox="-120 -97 240 164" xmlns="http://www.w3.org/2000/svg">
+          <path d="M -8,4 C -16,44 -62,60 -74,38 C -86,16 -66,-14 -46,-12 C -28,-10 -14,-4 -8,0 Z" fill="#2D5573"/>
+          <path d="M -6,3 C -13,38 -52,52 -62,32 C -72,14 -54,-10 -38,-9 C -22,-8 -10,-3 -6,0 Z" fill="#3A6A8E"/>
+          <path d="M -4,2 C -9,30 -42,44 -50,26 C -58,10 -44,-7 -30,-5 C -18,-4 -8,-2 -4,0 Z" fill="#4A7FA5"/>
+          <path d="M 8,4 C 16,44 62,60 74,38 C 86,16 66,-14 46,-12 C 28,-10 14,-4 8,0 Z" fill="#C05C38"/>
+          <path d="M 6,3 C 13,38 52,52 62,32 C 72,14 54,-10 38,-9 C 22,-8 10,-3 6,0 Z" fill="#D4704A"/>
+          <path d="M 4,2 C 9,30 42,44 50,26 C 58,10 44,-7 30,-5 C 18,-4 8,-2 4,0 Z" fill="#E8845A"/>
+          <path d="M -8,-2 C -24,-70 -98,-96 -112,-58 C -125,-20 -98,38 -66,33 C -42,28 -18,12 -8,0 Z" fill="#2D5573"/>
+          <path d="M -6,-2 C -20,-60 -84,-82 -98,-48 C -110,-14 -86,34 -58,28 C -36,24 -14,10 -6,0 Z" fill="#3A6A8E"/>
+          <path d="M -4,-2 C -15,-48 -70,-66 -82,-36 C -92,-8 -72,26 -48,22 C -30,18 -12,8 -4,0 Z" fill="#4A7FA5"/>
+          <path d="M 8,-2 C 24,-70 98,-96 112,-58 C 125,-20 98,38 66,33 C 42,28 18,12 8,0 Z" fill="#C05C38"/>
+          <path d="M 6,-2 C 20,-60 84,-82 98,-48 C 110,-14 86,34 58,28 C 36,24 14,10 6,0 Z" fill="#D4704A"/>
+          <path d="M 4,-2 C 15,-48 70,-66 82,-36 C 92,-8 72,26 48,22 C 30,18 12,8 4,0 Z" fill="#E8845A"/>
+          <path d="M 4,-2 C 2,-14 0,-20 0,-22 C -2,-14 -4,-6 -4,-2 C -2,-1 0,0 4,-2 Z" fill="#E8845A"/>
+          <path d="M -4,2 C -2,14 0,20 0,22 C 2,14 4,6 4,2 C 2,1 0,0 -4,2 Z" fill="#4A7FA5"/>
+          <ellipse cx="0" cy="0" rx="3" ry="3" fill="#1A1A2E"/>
+        </svg>
+        </span>
+        <span>ContinuousReader</span>
+      </div>
+      <p class="footer-tagline" data-i18n="foot.tagline">Built for readers who don’t just browse.</p>
+    </div>
+    <div class="footer-col">
+      <h5 data-i18n="foot.col.product">Product</h5>
+      <ul class="feature-list feature-list--inline">
+        <li><a href="features.html" data-i18n="nav.features">Features</a></li>
+        <li><a href="platforms.html" data-i18n="nav.platforms">Platforms</a></li>
+        <li><a href="family.html" data-i18n="nav.family">Family</a></li>
+        <li><a href="download.html" data-i18n="nav.download">Download</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5 data-i18n="foot.col.info">Info</h5>
+      <ul class="feature-list feature-list--inline">
+        <li><a href="whats-new.html" data-i18n="foot.link.highlights">Release highlights</a></li>
+        <li><a href="changelog.html" data-i18n="foot.link.changelog">What’s New</a></li>
+        <li><a href="compare.html" data-i18n="foot.link.compare">Compared</a></li>
+        <li><a href="integrations.html" data-i18n="foot.link.integr">AI, voice, Spotlight</a></li>
+        <li><a href="privacy.html" data-i18n="foot.link.privacy">Privacy</a></li>
+        <li><a href="contact.html" data-i18n="foot.link.contact">Contact</a></li>
+        <li><a href="https://www.reddit.com/r/ContinuousReader/" target="_blank" rel="noopener" data-i18n="foot.link.devlog">Dev log on Reddit</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5 data-i18n="foot.col.language">Language</h5>
+      <ul class="feature-list feature-list--inline">
+        <li><a href="#" data-lang="en">English</a></li>
+        <li><a href="#" data-lang="ru">Русский</a></li>
+        <li><a href="#" data-lang="uk">Українська</a></li>
+        <li><a href="#" data-lang="es">Español</a></li>
+        <li><a href="#" data-lang="fr">Français</a></li>
+        <li><a href="#" data-lang="de">Deutsch</a></li>
+        <li><a href="#" data-lang="zh">简体中文</a></li>
+        <li><a href="#" data-lang="ja">日本語</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span data-i18n="foot.copy">© 2026 ContinuousReader. Developed by Oleksii Koshkin.</span>
+    <span data-i18n="foot.signoff">A reader’s reader.</span>
+    <span class="footer-mt-note" data-i18n="foot.mtNote"></span>
+  </div>
+</footer>
+
+<script src="js/i18n.js"></script>
+<script src="js/main.js"></script>
+
+  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3e1030353e074be59240a656f79267da"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
